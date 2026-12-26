@@ -7,9 +7,11 @@ on:
         required: false
         default: ""
   schedule:
-    - cron: "0 5 1 * *"     # il 1 di ogni mese, listino completo
+    - cron: "37 3 1,15 * *"     # il 1 e il 15 di ogni mese alle 03:37 UTC (04:37 o 05:37 in Italia)
 permissions:
   contents: write
+concurrency:
+  group: aggiorna-ev
 jobs:
   scrape:
     runs-on: ubuntu-latest
@@ -22,13 +24,17 @@ jobs:
       - name: Scraper
         env:
           MODELLI: ${{ github.event.inputs.modelli }}
+          PYTHONUNBUFFERED: "1"
         run: |
-          if [ -n "$MODELLI" ]; then python scrape.py --debug --models $MODELLI; else python scrape.py --debug; fi
+          if [ -n "$MODELLI" ]; then python scrape.py --debug --models $MODELLI; else python scrape.py --max-minutes 320; fi
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: debug, path: debug/ }
+        with: { name: debug, path: debug/, if-no-files-found: ignore }
       - name: Commit risultati
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add data index.html && git commit -m "Aggiornamento dati $(date +%F)" || echo "nessuna modifica"
+          git add data index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Aggiornamento dati $(date +%F)"
+          git pull --rebase -X theirs
           git push
