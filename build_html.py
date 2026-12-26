@@ -36,11 +36,11 @@ td.t,th.t{text-align:left}td a{color:#1d4ed8;text-decoration:none}td a:hover{tex
 .hint{color:#666;margin-top:6px}
 </style></head><body>
 <h1>Auto elettriche (BEV) – listino Quattroruote</h1>
-<div class="sub">Aggiornato al __DATE__ · __N__ allestimenti in archivio. Autonomia in corsivo = calcolata (capacità batteria/consumo×100). Righe gialle = esaurimento scorte.</div>
+<div class="sub">Ultimo controllo: __DATE__ · __N__ allestimenti in archivio. Autonomia in corsivo = calcolata (capacità batteria/consumo×100). Righe gialle = esaurimento scorte o non più in listino. Ultimo aggiornamento = data in cui i dati dell'allestimento sono stati letti la prima volta o sono cambiati.</div>
 
 <div class="bar">
  <input type="text" id="q" placeholder="Filtra (es. tesla, suv, 2026)…">
- <label><input type="checkbox" id="ne">nascondi esauriti</label>
+ <label><input type="checkbox" id="ne">nascondi esauriti e fuori listino</label>
  <label><input type="checkbox" id="np" checked>nascondi senza prezzo (fuori listino)</label>
  <label><input type="checkbox" id="base">solo allestimento base
   <select id="bmode"><option value="m">il più economico di ogni modello</option><option value="a">il più economico per modello e nome allestimento</option></select></label>
@@ -76,7 +76,7 @@ const COLS=[
  {k:"cons",l:"Consumo",u:"kWh/100km"},{k:"autonomia",l:"Autonomia",u:"km"},{k:"prezzo",l:"Prezzo",u:"€"},
  {k:"h",l:"H",u:"cm"},{k:"w",l:"W",u:"cm"},{k:"l",l:"L",u:"cm"},{k:"m",l:"M",u:"kg"},
  {k:"pomol",l:"P omol",u:"cv"},{k:"ppeak",l:"P peak",u:"cv"},{k:"anno",l:"Anno"},
- {k:"stato",l:"Stato",t:1}];
+ {k:"stato",l:"Stato",t:1},{k:"aggiornato_il",l:"Ultimo aggiornamento",t:1}];
 const NUM=COLS.filter(c=>!c.t);
 DATA.forEach(d=>{d._s=(d.modello+" "+d.allestimento+" "+(d.tipo||"")+" "+d.anno+" "+d.stato).toLowerCase()});
 const $=id=>document.getElementById(id);
@@ -138,6 +138,7 @@ function renderTable(r){
   if(v==null||v==="")return '<td class="na">n.d.</td>';
   if(c.k=="allestimento")return `<td class="t"><a href="${d.url}" target="_blank" rel="noopener">${v}</a></td>`;
   if(c.k=="autonomia")return `<td class="${d.autonomia_fonte=="calcolata"?"calc":""}">${v}</td>`;
+  if(c.k=="aggiornato_il")return `<td>${v.split("-").reverse().join("/")}</td>`;
   if(c.t)return `<td class="t">${v}</td>`;
   return `<td>${fmt(v,c.k)}</td>`}).join("")+"</tr>").join("");
 }
@@ -157,7 +158,7 @@ function drawChart(r){
  const dpr=window.devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;
  cv.width=W*dpr;cv.height=H*dpr;const g=cv.getContext("2d");g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
  const ok=r.filter(d=>d[xk]!=null&&d[yk]!=null),skipped=r.length-ok.length;
- $("ghint").textContent=`${ok.length} punti`+(skipped?` (${skipped} allestimenti senza valore per un asse, esclusi)`:"")+" · passa sopra un punto per i dettagli, clic per aprire la scheda. I punti rispettano i filtri qui sopra. Gialli = esaurimento scorte.";
+ $("ghint").textContent=`${ok.length} punti`+(skipped?` (${skipped} allestimenti senza valore per un asse, esclusi)`:"")+" · passa sopra un punto per i dettagli, clic per aprire la scheda. I punti rispettano i filtri qui sopra. Gialli = esaurimento scorte o non più in listino.";
  const m={l:70,r:20,t:16,b:52};pts=[];
  if(!ok.length){g.fillStyle="#666";g.font="14px system-ui";g.fillText("Nessun dato con i filtri attuali",m.l,60);return}
  let x0=Math.min(...ok.map(d=>d[xk])),x1=Math.max(...ok.map(d=>d[xk])),y0=Math.min(...ok.map(d=>d[yk])),y1=Math.max(...ok.map(d=>d[yk]));

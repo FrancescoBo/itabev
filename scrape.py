@@ -17,7 +17,7 @@ from bs4 import BeautifulSoup
 BASE = "https://www.quattroruote.it"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 FIELDS = ["modello", "allestimento", "tipo", "posti", "cap", "h", "w", "l", "m", "pomol",
-          "ppeak", "cons", "vmax", "prezzo", "anno", "autonomia", "autonomia_fonte", "stato", "url"]
+          "ppeak", "cons", "vmax", "prezzo", "anno", "autonomia", "autonomia_fonte", "stato", "url", "aggiornato_il"]
 
 ARGS = None
 TL = threading.local()
@@ -278,11 +278,84 @@ def pmap(fn, items, label, workers, deadline):
     return out
 
 
+# ---------- confronto con la corsa precedente ----------
+# campi il cui cambiamento aggiorna la data (i nomi e l'URL possono cambiare senza che cambi l'auto)
+CONFRONTO = ["tipo", "posti", "cap", "h", "w", "l", "m", "pomol", "ppeak", "cons", "vmax", "prezzo", "autonomia", "stato"]
+FUORI = "non più in listino"
+MARCHE_FALLITE = set()     # marche con una pagina modello non letta: le loro righe non si toccano
+
+
+def chiave(url):
+    """Codice numerico finale dell'URL: identifica l'allestimento anche se cambia il testo dell'indirizzo."""
+    m = re.search(r"(\d{9,})$", url)
+    return m.group(1) if m else url
+
+
+def marca_di(url):
+    return url.split("/auto/")[1].split("/")[0]
+
+
+def carica_precedenti():
+    try:
+        j = json.load(open("data/ev_ita.json", encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    data = j["aggiornato"][:10]
+    out = {}
+    for r in j["righe"]:
+        r.setdefault("aggiornato_il", data)
+        out[chiave(r["url"])] = r
+    return out
+
+
+def unisci(nuove, prima, oggi, saltati, completa):
+    """Unisce le righe lette oggi con quelle precedenti. Ritorna (righe, modifiche)."""
+    righe, modifiche, viste = [], [], set()
+
+    def log(tipo, r, dettaglio=""):
+        modifiche.append({"data": oggi, "tipo": tipo, "modello": r["modello"], "allestimento": r["allestimento"],
+                          "dettaglio": dettaglio, "url": r["url"]})
+
+    for r in nuove:
+        k = chiave(r["url"])
+        if k in viste:
+            continue
+        viste.add(k)
+        v = prima.get(k)
+        if v is None:
+            r["aggiornato_il"] = oggi
+            if prima:
+                log("nuovo", r, f"prezzo {r['prezzo']}")
+        else:
+            diff = [f"{c}: {v.get(c)} -> {r.get(c)}" for c in CONFRONTO if v.get(c) != r.get(c)]
+            r["aggiornato_il"] = oggi if diff else v["aggiornato_il"]
+            if diff:
+                log("modificato", r, "; ".join(diff))
+        righe.append(r)
+
+    mancanti = [k for k in prima if k not in viste]
+    # "fuori listino" solo se la corsa e' completa e affidabile (ha ritrovato almeno il 90% di prima)
+    attive = [k for k in prima if prima[k].get("stato") != FUORI]
+    affidabile = completa and sum(k in viste for k in attive) >= 0.9 * len(attive)
+    saltate = {chiave(u) for u in saltati}
+    for k in mancanti:
+        r = prima[k]
+        if affidabile and k not in saltate and r.get("stato") != FUORI and marca_di(r["url"]) not in MARCHE_FALLITE:
+            r["stato"], r["aggiornato_il"] = FUORI, oggi
+            log("non più in listino", r)
+        righe.append(r)
+    if completa and prima and not affidabile:
+        print("ATTENZIONE: ritrovato meno del 90% degli allestimenti: nessuna riga segnata fuori listino", flush=True)
+    return [{c: r.get(c) for c in FIELDS} for r in righe], modifiche
+
+
 def process_model(mod):
     """Tutti gli allestimenti BEV di un modello (+ stato esaurimento)."""
     rows, scart = [], []
     marca, nome = mod.split("/", 1)
     vers, title = model_versions(mod)
+    if not vers:
+        MARCHE_FALLITE.add(marca)
     if title and title.lower().startswith(marca.replace("-", " ").lower()):
         etichetta = marca.replace("-", " ").upper() + title[len(marca):]
     elif title:
@@ -327,6 +400,7 @@ def main():
     ap.add_argument("--debug", action="store_true")
     ARGS = ap.parse_args()
     deadline = time.time() + ARGS.max_minutes * 60
+    prima = carica_precedenti()
     if ARGS.resume and os.path.exists(CACHE_FILE):
         CACHE.update(json.load(open(CACHE_FILE, encoding="utf-8")))
         print(f"Cache: {len(CACHE)} schede riusate", flush=True)
@@ -362,6 +436,10 @@ def main():
     if not rows:
         sys.exit("ERRORE: 0 allestimenti BEV trovati. File esistenti NON modificati (controlla debug/).")
     rows = list({r["url"]: r for r in rows}.values())  # niente doppioni
+    oggi = date.today().isoformat()
+    completa = not partial and not ARGS.models and not ARGS.limit
+    rows, modifiche = unisci(rows, prima, oggi, [x["url"] for x in scartate], completa)
+    print(f"Modifiche rispetto alla corsa precedente: {len(modifiche)}", flush=True)
     rows.sort(key=lambda r: (r["modello"], r["prezzo"] or 0))
     os.makedirs("data", exist_ok=True)
     with open("data/ev_ita.csv", "w", newline="", encoding="utf-8-sig") as f:
@@ -373,6 +451,12 @@ def main():
     with open("data/scartate.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, ["url", "motivo"], delimiter=";")
         w.writeheader(); w.writerows(scartate)
+    nuovo_log = not os.path.exists("data/modifiche.csv")
+    with open("data/modifiche.csv", "a", newline="", encoding="utf-8-sig" if nuovo_log else "utf-8") as f:
+        w = csv.DictWriter(f, ["data", "tipo", "modello", "allestimento", "dettaglio", "url"], delimiter=";")
+        if nuovo_log:
+            w.writeheader()
+        w.writerows(modifiche)
     import build_html
     build_html.build()
     print(f"Fatto{' (PARZIALE)' if partial else ''}: {len(rows)} allestimenti BEV, {len(scartate)} scartati", flush=True)
