@@ -1,1 +1,445 @@
 ﻿data;tipo;modello;allestimento;dettaglio;url
+2026-12-26;modificato;ALFA ROMEO Junior;Junior 156 CV BEV;prezzo: 40250 -> 40750;https://www.quattroruote.it/auto/alfa-romeo/junior/junior-156-cv-bev-152226202509
+2026-12-26;modificato;ALFA ROMEO Junior;Junior 156 CV BEV Sprint;prezzo: 42150 -> 42650;https://www.quattroruote.it/auto/alfa-romeo/junior/junior-156-cv-bev-sprint-156512202604
+2026-12-26;modificato;ALFA ROMEO Junior;Junior 156 CV BEV Ti;prezzo: 43650 -> 44150;https://www.quattroruote.it/auto/alfa-romeo/junior/junior-156-cv-bev-ti-156513202604
+2026-12-26;modificato;ALFA ROMEO Junior;Junior 156 CV BEV Edizione Luna Rossa;prezzo: 46650 -> 47150;https://www.quattroruote.it/auto/alfa-romeo/junior/junior-156-cv-bev-edizione-luna-rossa-159830202609
+2026-12-26;modificato;ALFA ROMEO Junior;Junior 280 CV BEV Veloce;prezzo: 49850 -> 50350;https://www.quattroruote.it/auto/alfa-romeo/junior/junior-280-cv-bev-veloce-154265202604
+2026-12-26;modificato;AUDI Q6 e-tron;Q6 SPB e-tron S line edition;m: 2275 -> 2200;https://www.quattroruote.it/auto/audi/q6-e-tronS/q6-spb-e-tron-s-line-edition-154423202411
+2026-12-26;nuovo;BMW i3;i3 40 xDrive Business;prezzo 59900;https://www.quattroruote.it/auto/bmw/i3/i3-40-xdrive-business-162140202612
+2026-12-26;nuovo;BMW i3;i3 40 xDrive;prezzo 59900;https://www.quattroruote.it/auto/bmw/i3/i3-40-xdrive-159773202609
+2026-12-26;nuovo;BMW i3;i3 40 xDrive Msport;prezzo 63800;https://www.quattroruote.it/auto/bmw/i3/i3-40-xdrive-msport-159774202609
+2026-12-26;nuovo;BMW i3;i3 50 xDrive;prezzo 64750;https://www.quattroruote.it/auto/bmw/i3/i3-50-xdrive-159776202609
+2026-12-26;nuovo;BMW i3;i3 50 xDrive Business;prezzo 64750;https://www.quattroruote.it/auto/bmw/i3/i3-50-xdrive-business-162141202612
+2026-12-26;nuovo;BMW i3;i3 40 xDrive Msport Pro;prezzo 66950;https://www.quattroruote.it/auto/bmw/i3/i3-40-xdrive-msport-pro-159775202609
+2026-12-26;nuovo;BMW i3;i3 50 xDrive Msport;prezzo 68650;https://www.quattroruote.it/auto/bmw/i3/i3-50-xdrive-msport-159777202609
+2026-12-26;nuovo;BMW i3;i3 50 xDrive Msport Pro;prezzo 71800;https://www.quattroruote.it/auto/bmw/i3/i3-50-xdrive-msport-pro-159778202609
+2026-12-26;modificato;BMW i4;i4 eDrive 35 Sport;prezzo: 59900 -> 60400;https://www.quattroruote.it/auto/bmw/i4/i4-edrive-35-sport-147973202505
+2026-12-26;modificato;BMW i4;i4 eDrive 40 Msport Edition;prezzo: 60000 -> 60500;https://www.quattroruote.it/auto/bmw/i4/i4-edrive-40-msport-edition-152821202505
+2026-12-26;modificato;BMW i4;i4 eDrive 35 Msport;prezzo: 64600 -> 65100;https://www.quattroruote.it/auto/bmw/i4/i4-edrive-35-msport-147974202505
+2026-12-26;modificato;BMW i4;i4 xDrive 40 Msport Edition;prezzo: 65000 -> 65500;https://www.quattroruote.it/auto/bmw/i4/i4-xdrive-40-msport-edition-152824202405
+2026-12-26;modificato;BMW i4;i4 eDrive 40 Sport;prezzo: 65050 -> 65550;https://www.quattroruote.it/auto/bmw/i4/i4-edrive-40-sport-141789202505
+2026-12-26;modificato;BMW i4;i4 eDrive 35 Msport Pro;prezzo: 66500 -> 67000;https://www.quattroruote.it/auto/bmw/i4/i4-edrive-35-msport-pro-152820202505
+2026-12-26;modificato;BMW i4;i4 eDrive 40 Msport;prezzo: 69750 -> 70250;https://www.quattroruote.it/auto/bmw/i4/i4-edrive-40-msport-141790202505
+2026-12-26;modificato;BMW i4;i4 xDrive 40 Sport;prezzo: 70050 -> 70550;https://www.quattroruote.it/auto/bmw/i4/i4-xdrive-40-sport-152827202405
+2026-12-26;modificato;BMW i4;i4 eDrive 40 Msport Pro;prezzo: 71650 -> 72150;https://www.quattroruote.it/auto/bmw/i4/i4-edrive-40-msport-pro-152822202505
+2026-12-26;modificato;BMW i4;i4 xDrive 40 Msport;prezzo: 74750 -> 75250;https://www.quattroruote.it/auto/bmw/i4/i4-xdrive-40-msport-152826202405
+2026-12-26;modificato;BMW i4;i4 xDrive 40 Msport Pro;prezzo: 76650 -> 77150;https://www.quattroruote.it/auto/bmw/i4/i4-xdrive-40-msport-pro-152825202405
+2026-12-26;modificato;BMW i4;i4 xDrive M60;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/bmw/i4/i4-xdrive-m60-155885202505
+2026-12-26;nuovo;BMW i4;i4 xDrive M60 Msport;prezzo 80100;https://www.quattroruote.it/auto/bmw/i4/i4-xdrive-m60-msport-162151202612
+2026-12-26;modificato;BMW i4;i4 xDrive M60 Msport Pro;prezzo: 80600 -> 81100;https://www.quattroruote.it/auto/bmw/i4/i4-xdrive-m60-msport-pro-155886202505
+2026-12-26;modificato;BMW i7;i7 xDrive 50 Design Pure Excellence;pomol: 211 -> 234;https://www.quattroruote.it/auto/bmw/i7/i7-xdrive-50-design-pure-excellence-158324202605
+2026-12-26;modificato;BMW i7;i7 xDrive 50 Msport;pomol: 211 -> 234;https://www.quattroruote.it/auto/bmw/i7/i7-xdrive-50-msport-158325202605
+2026-12-26;modificato;BMW i7;i7 xDrive 50 Msport Pro;pomol: 211 -> 234;https://www.quattroruote.it/auto/bmw/i7/i7-xdrive-50-msport-pro-158326202605
+2026-12-26;modificato;BMW i7;i7 xDrive 50 Des. Pure Exc. Prem. Coll.;pomol: 211 -> 234;https://www.quattroruote.it/auto/bmw/i7/i7-xdrive-50-des-pure-exc-prem-coll-158327202605
+2026-12-26;modificato;BMW i7;i7 xDrive 50 Msport Premiere Collection;pomol: 211 -> 234;https://www.quattroruote.it/auto/bmw/i7/i7-xdrive-50-msport-premiere-collection-158329202605
+2026-12-26;modificato;BMW i7;i7 xDrive 50 Msport Pro Prem. Collection;pomol: 211 -> 234;https://www.quattroruote.it/auto/bmw/i7/i7-xdrive-50-msport-pro-prem-collection-158330202605
+2026-12-26;modificato;BMW i7;i7 M70;pomol: 211 -> 262;https://www.quattroruote.it/auto/bmw/i7/i7-m70-149207202605
+2026-12-26;modificato;BMW i7;i7 M70 Premiere Collection;pomol: 211 -> 262;https://www.quattroruote.it/auto/bmw/i7/i7-m70-premiere-collection-158331202605
+2026-12-26;modificato;BMW iX3;iX3 50 xDrive;prezzo: 72000 -> None;https://www.quattroruote.it/auto/bmw/ix3------na5/ix3-50-xdrive-156417202509
+2026-12-26;modificato;BMW iX3;iX3 40;prezzo: 63900 -> None;https://www.quattroruote.it/auto/bmw/ix3------na5/ix3-40-158194202605
+2026-12-26;modificato;BMW iX3;iX3 40 xDrive;"pomol: 184 -> 231; prezzo: 66900 -> None";https://www.quattroruote.it/auto/bmw/ix3------na5/ix3-40-xdrive-159866202609
+2026-12-26;nuovo;BMW iX1;iX1 eDrive 20 Business;prezzo 47900;https://www.quattroruote.it/auto/bmw/ix1/ix1-edrive-20-business-161981202612
+2026-12-26;modificato;BMW iX1;iX1 eDrive 20;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/bmw/ix1/ix1-edrive-20-149856202311
+2026-12-26;nuovo;BMW iX1;iX1 xDrive 30 Business;prezzo 58800;https://www.quattroruote.it/auto/bmw/ix1/ix1-xdrive-30-business-161982202612
+2026-12-26;modificato;BMW iX1;iX1 xDrive 30;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/bmw/ix1/ix1-xdrive-30-146553202311
+2026-12-26;modificato;BMW IX5;iX5 60 xDrive;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/bmw/ix5/ix5-60-xdrive-159988202610
+2026-12-26;nuovo;BMW IX5;iX5 60 xDrive Business;prezzo 99700;https://www.quattroruote.it/auto/bmw/ix5/ix5-60-xdrive-business-162149202612
+2026-12-26;nuovo;BMW iX3;iX3 40 Business;prezzo 63900;https://www.quattroruote.it/auto/bmw/ix3/ix3-40-business-162090202612
+2026-12-26;nuovo;BMW iX3;iX3 40 xDrive Business;prezzo 66900;https://www.quattroruote.it/auto/bmw/ix3/ix3-40-xdrive-business-162091202612
+2026-12-26;modificato;BMW iX3;iX3 40 xDrive Msport;pomol: 184 -> 231;https://www.quattroruote.it/auto/bmw/ix3/ix3-40-xdrive-msport-159867202609
+2026-12-26;nuovo;BMW iX3;iX3 50 xDrive Business;prezzo 72000;https://www.quattroruote.it/auto/bmw/ix3/ix3-50-xdrive-business-162092202612
+2026-12-26;modificato;BMW iX3;iX3 40 xDrive Msport Pro;pomol: 184 -> 231;https://www.quattroruote.it/auto/bmw/ix3/ix3-40-xdrive-msport-pro-159868202609
+2026-12-26;modificato;BMW iX2;iX2 eDrive 20 Special Edition;prezzo: 45200 -> 45700;https://www.quattroruote.it/auto/bmw/ix2/ix2-edrive-20-special-edition-153778202409
+2026-12-26;modificato;BMW iX2;iX2 eDrive 20;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/bmw/ix2/ix2-edrive-20-151379202401
+2026-12-26;nuovo;BMW iX2;iX2 eDrive 20 Business;prezzo 50000;https://www.quattroruote.it/auto/bmw/ix2/ix2-edrive-20-business-161990202612
+2026-12-26;modificato;BMW iX2;iX2 eDrive 20 Msport;prezzo: 53850 -> 54350;https://www.quattroruote.it/auto/bmw/ix2/ix2-edrive-20-msport-151380202401
+2026-12-26;modificato;BMW iX2;iX2 eDrive 20 Msport Pro;prezzo: 57650 -> 58150;https://www.quattroruote.it/auto/bmw/ix2/ix2-edrive-20-msport-pro-152275202404
+2026-12-26;modificato;BMW iX2;iX2 xDrive 30;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/bmw/ix2/ix2-xdrive-30-149984202310
+2026-12-26;nuovo;BMW iX2;iX2 xDrive 30 Business;prezzo 60900;https://www.quattroruote.it/auto/bmw/ix2/ix2-xdrive-30-business-161991202612
+2026-12-26;modificato;BMW iX2;iX2 xDrive 30 Msport;prezzo: 64750 -> 65250;https://www.quattroruote.it/auto/bmw/ix2/ix2-xdrive-30-msport-149985202310
+2026-12-26;modificato;BMW iX2;iX2 xDrive 30 Msport Pro;prezzo: 68550 -> 69050;https://www.quattroruote.it/auto/bmw/ix2/ix2-xdrive-30-msport-pro-152276202404
+2026-12-26;modificato;CHANGAN Deepal S07;Deepal S07;"m: 2110 -> 2185; pomol: 82 -> 136; vmax: 180 -> 185";https://www.quattroruote.it/auto/changan/deepal-s07/deepal-s07-157252202609
+2026-12-26;modificato;CIRELLI Cirelli 5;Cirelli 5 BEV Single Setup;"pomol: 122 -> 109; stato: disponibile -> esaurimento scorte";https://www.quattroruote.it/auto/cirelli/cirelli-5/cirelli-5-bev-single-setup-156165202507
+2026-12-26;modificato;CITROEN E-Berlingo;e-Berlingo motore elettr. 136 CV M Plus;prezzo: 36480 -> 37130;https://www.quattroruote.it/auto/citroen/e-berlingo/e-berlingo-motore-elettr-136-cv-m-plus-152253202404
+2026-12-26;modificato;CITROEN E-Berlingo;e-Berlingo m.elettr. 136 CV M 30 anni;prezzo: 38480 -> 39130;https://www.quattroruote.it/auto/citroen/e-berlingo/e-berlingo-melettr-136-cv-m-30-anni-158656202607
+2026-12-26;modificato;CITROEN E-Berlingo;e-Berlingo motore elettr. 136 CV M Max;prezzo: 38930 -> 39580;https://www.quattroruote.it/auto/citroen/e-berlingo/e-berlingo-motore-elettr-136-cv-m-max-152254202404
+2026-12-26;modificato;CITROEN C5 Aircross;C5 Aircross 210 CV Comfort Range You;prezzo: 38190 -> 38290;https://www.quattroruote.it/auto/citroen/c5-aircross/c5-aircross-210-cv-comfort-range-you-156211202507
+2026-12-26;modificato;CITROEN C5 Aircross;C5 Aircross 210 CV Comfort Range Plus;prezzo: 41190 -> 41290;https://www.quattroruote.it/auto/citroen/c5-aircross/c5-aircross-210-cv-comfort-range-plus-156212202507
+2026-12-26;modificato;CITROEN C5 Aircross;C5 Aircross mot. el. 210CV Comf.R. Emer.;prezzo: 43190 -> 43290;https://www.quattroruote.it/auto/citroen/c5-aircross/c5-aircross-mot-el-210cv-comfr-emer-159948202610
+2026-12-26;modificato;CITROEN C5 Aircross;C5 Aircross 210 CV Comfort Range Max;prezzo: 44190 -> 44290;https://www.quattroruote.it/auto/citroen/c5-aircross/c5-aircross-210-cv-comfort-range-max-156213202507
+2026-12-26;modificato;CITROEN C5 Aircross;C5 Aircross 230 CV Long Range Plus;prezzo: 45890 -> 45990;https://www.quattroruote.it/auto/citroen/c5-aircross/c5-aircross-230-cv-long-range-plus-158658202607
+2026-12-26;modificato;CITROEN C5 Aircross;C5 Aircross mot. el. 230CV Long R. Emer.;prezzo: 47890 -> 47990;https://www.quattroruote.it/auto/citroen/c5-aircross/c5-aircross-mot-el-230cv-long-r-emer-159949202610
+2026-12-26;modificato;CITROEN C5 Aircross;C5 Aircross 230 CV Long Range Max;prezzo: 48890 -> 48990;https://www.quattroruote.it/auto/citroen/c5-aircross/c5-aircross-230-cv-long-range-max-158659202607
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross motore elettrico 113 CV You;prezzo: 26990 -> 27090;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-motore-elettrico-113-cv-you-153185202512
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross mot. ele. Ex. R. 113 CV You;prezzo: 28990 -> 29090;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-mot-ele-ex-r-113-cv-you-157089202601
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross motore elettrico 113 CV Plus;prezzo: 29190 -> 29290;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-motore-elettrico-113-cv-plus-154902202512
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross mot. ele. Ex. R. 113 CV Plus;prezzo: 31190 -> 31290;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-mot-ele-ex-r-113-cv-plus-157088202601
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross motore elettrico 113 CV Max;prezzo: 31390 -> 31490;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-motore-elettrico-113-cv-max-153187202512
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross mot. ele. Ex. R. 113 CV Bus.;prezzo: 31790 -> 31890;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-mot-ele-ex-r-113-cv-bus-157882202604
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross mot. ele. Ex. R. 113 Coll.;prezzo: 32190 -> 32290;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-mot-ele-ex-r-113-coll-157883202604
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross mot. ele. Ex. R. 113 CV Max;prezzo: 33390 -> 33490;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-mot-ele-ex-r-113-cv-max-157087202601
+2026-12-26;modificato;CITROEN C3 Aicross;C3 Aircross mot.ele. Ex.R. 113CV Outdoor;prezzo: 34890 -> 34990;https://www.quattroruote.it/auto/citroen/c3-aicross/c3-aircross-motele-exr-113cv-outdoor-159932202610
+2026-12-26;modificato;CITROEN E-C4;e-C4 motore elettrico 136 CV You;prezzo: 36000 -> 36100;https://www.quattroruote.it/auto/citroen/e-c4/e-c4-motore-elettrico-136-cv-you-149939202410
+2026-12-26;modificato;CITROEN E-C4;e-C4 motore elettrico 136 CV Plus;prezzo: 36500 -> 36600;https://www.quattroruote.it/auto/citroen/e-c4/e-c4-motore-elettrico-136-cv-plus-149940202410
+2026-12-26;modificato;CITROEN E-C4;e-C4 motore elettrico 156 CV Collection;prezzo: 38500 -> 38600;https://www.quattroruote.it/auto/citroen/e-c4/e-c4-motore-elettrico-156-cv-collection-155623202604
+2026-12-26;modificato;CITROEN E-C4;e-C4 motore elettrico 156 CV Max;prezzo: 39550 -> 39650;https://www.quattroruote.it/auto/citroen/e-c4/e-c4-motore-elettrico-156-cv-max-149941202410
+2026-12-26;nuovo;CITROEN E-C4;e-C4 motore elettrico 156 CV Prime;prezzo 41950;https://www.quattroruote.it/auto/citroen/e-c4/e-c4-motore-elettrico-156-cv-prime-161900202612
+2026-12-26;modificato;CITROEN E-C4 X;e-C4 X motore elettrico 136 CV You;prezzo: 35650 -> 35750;https://www.quattroruote.it/auto/citroen/e-c4-x/e-c4-x-motore-elettrico-136-cv-you-149919202410
+2026-12-26;modificato;CITROEN E-C4 X;e-C4 X motore elettrico 136 CV Plus;prezzo: 36550 -> 36650;https://www.quattroruote.it/auto/citroen/e-c4-x/e-c4-x-motore-elettrico-136-cv-plus-149920202410
+2026-12-26;modificato;CITROEN E-C4 X;e-C4 X motore elettrico 156 CV Plus;prezzo: 37550 -> 37650;https://www.quattroruote.it/auto/citroen/e-c4-x/e-c4-x-motore-elettrico-156-cv-plus-154015202410
+2026-12-26;modificato;CITROEN E-C4 X;e-C4 X motore elettrico 156 CV Max;prezzo: 39600 -> 39700;https://www.quattroruote.it/auto/citroen/e-c4-x/e-c4-x-motore-elettrico-156-cv-max-149922202410
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore el. 113 CV You Urban Range;prezzo: 20490 -> 20590;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-el-113-cv-you-urban-range-156706202510
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore el. 113 CV Tonic Urban Range;prezzo: 21290 -> 21390;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-el-113-cv-tonic-urban-range-158649202607
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore el. 113 CV Plus Urban Range;prezzo: 23900 -> 24000;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-el-113-cv-plus-urban-range-156707202510
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore elettrico 113 CV You;prezzo: 23900 -> 24000;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-elettrico-113-cv-you-151469202402
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore elettrico 113 CV Tonic;prezzo: 24700 -> 24800;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-elettrico-113-cv-tonic-158648202607
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore elettrico 113 CV Plus;prezzo: 26400 -> 26500;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-elettrico-113-cv-plus-154896202502
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore elettrico 113 CV Collection;prezzo: 27400 -> 27500;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-elettrico-113-cv-collection-157865202604
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore elettrico 113 CV Max;prezzo: 28400 -> 28500;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-elettrico-113-cv-max-151470202402
+2026-12-26;modificato;CITROEN E-C3;e-C3 motore elettrico 113 CV Outdoor;prezzo: 29900 -> 30000;https://www.quattroruote.it/auto/citroen/e-c3/e-c3-motore-elettrico-113-cv-outdoor-159911202610
+2026-12-26;modificato;CITROEN E-SpaceTourer;e-SpaceTourer (75kWh) M Business;prezzo: 57500 -> 58550;https://www.quattroruote.it/auto/citroen/e-spacetourer/e-spacetourer-75kwh-m-business-139568202406
+2026-12-26;modificato;CITROEN E-SpaceTourer;e-SpaceTourer (75kWh) XL Business;prezzo: 58500 -> 59550;https://www.quattroruote.it/auto/citroen/e-spacetourer/e-spacetourer-75kwh-xl-business-139570202406
+2026-12-26;modificato;CITROEN E-SpaceTourer;e-SpaceTourer (75kWh) M Business Lounge;prezzo: 64900 -> 65950;https://www.quattroruote.it/auto/citroen/e-spacetourer/e-spacetourer-75kwh-m-business-lounge-139571202406
+2026-12-26;modificato;CITROEN E-SpaceTourer;e-SpaceTourer (75kWh) XL Business Lounge;prezzo: 65900 -> 66950;https://www.quattroruote.it/auto/citroen/e-spacetourer/e-spacetourer-75kwh-xl-business-lounge-139569202406
+2026-12-26;modificato;CUPRA Born;Born 58kWh 190 CV Impulse+;prezzo: 41750 -> 42300;https://www.quattroruote.it/auto/cupra/born/born-58kwh-190-cv-impulse-plus-157908202604
+2026-12-26;modificato;CUPRA Born;Born 79kWh 231 CV Impulse+;prezzo: 46250 -> 46850;https://www.quattroruote.it/auto/cupra/born/born-79kwh-231-cv-impulse-plus-156246202604
+2026-12-26;modificato;CUPRA Born;Born 79kWh 326 CV VZ;prezzo: 51000 -> 51650;https://www.quattroruote.it/auto/cupra/born/born-79kwh-326-cv-vz-153190202604
+2026-12-26;modificato;DS DS 3;DS 3 E-Tense Pallas;prezzo: 42080 -> 42180;https://www.quattroruote.it/auto/ds/ds-3/ds-3-e-tense-pallas-153759202409
+2026-12-26;modificato;DS DS 3;DS 3 E-Tense Pallas+;prezzo: 42380 -> 42480;https://www.quattroruote.it/auto/ds/ds-3/ds-3-e-tense-pallas-plus-156533202509
+2026-12-26;nuovo;DS DS 3;DS 3 E-Tense Performance Line;prezzo 43080;https://www.quattroruote.it/auto/ds/ds-3/ds-3-e-tense-performance-line-146648202512
+2026-12-26;modificato;DS DS 3;DS 3 E-Tense Maison Sarah Lavoine;prezzo: 43380 -> 43480;https://www.quattroruote.it/auto/ds/ds-3/ds-3-e-tense-maison-sarah-lavoine-157846202604
+2026-12-26;modificato;DS DS 3;DS 3 E-Tense Ãtoile;prezzo: 45550 -> 45650;https://www.quattroruote.it/auto/ds/ds-3/ds-3-e-tense-etoile-153762202409
+2026-12-26;modificato;DS DS N°4;DS NÂ°4 E-Tense 215 Pallas;prezzo: 43750 -> 43850;https://www.quattroruote.it/auto/ds/ds-n4/ds-n4-e-tense-215-pallas-157323202602
+2026-12-26;modificato;DS DS N°4;DS NÂ°4 E-Tense 215 Business Line;prezzo: 44950 -> 45050;https://www.quattroruote.it/auto/ds/ds-n4/ds-n4-e-tense-215-business-line-157324202602
+2026-12-26;modificato;DS DS N°4;DS NÂ°4 E-Tense 215 Performance Line;prezzo: 44950 -> 45050;https://www.quattroruote.it/auto/ds/ds-n4/ds-n4-e-tense-215-performance-line-157326202602
+2026-12-26;modificato;DS DS N°4;DS NÂ°4 E-Tense 215 Ãtoile Alcantara;prezzo: 48400 -> 48500;https://www.quattroruote.it/auto/ds/ds-n4/ds-n4-e-tense-215-etoile-alcantara-157327202602
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 E-Tense 230;prezzo: 50900 -> 51000;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-e-tense-230-158526202606
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 E-Tense 230 Pallas;prezzo: 55200 -> 55300;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-e-tense-230-pallas-158528202606
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 Long Range E-Tense 245 Pallas;prezzo: 60300 -> 60400;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-long-range-e-tense-245-pallas-158529202606
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 E-Tense 230 Ãtoile;prezzo: 61440 -> 61540;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-e-tense-230-etoile-158537202606
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 Long Range E-Tense 245 Ãtoile;prezzo: 66540 -> 66640;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-long-range-e-tense-245-etoile-158539202606
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 E-Tense 230 La Premiere;prezzo: 67440 -> 67540;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-e-tense-230-la-premiere-158542202606
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 Long Range AWD E-Tense 350 Ãtoile;prezzo: 70340 -> 70440;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-long-range-awd-e-tense-350-etoile-158540202606
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 Long R. E-Tense 245 La Premiere;prezzo: 72540 -> 72640;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-long-r-e-tense-245-la-premiere-158543202606
+2026-12-26;modificato;DS DS N°7;DS NÂ°7 Long R. AWD E-Tense 350 La Prem.;prezzo: 76340 -> 76440;https://www.quattroruote.it/auto/ds/ds-n7/ds-n7-long-r-awd-e-tense-350-la-prem-158544202606
+2026-12-26;modificato;DS DS N°8;DS NÂ°8 FWD;prezzo: 57400 -> 57500;https://www.quattroruote.it/auto/ds/ds-n8/ds-n8-fwd-159885202610
+2026-12-26;modificato;DS DS N°8;DS NÂ°8 FWD Pallas;prezzo: 60080 -> 60180;https://www.quattroruote.it/auto/ds/ds-n8/ds-n8-fwd-pallas-155168202503
+2026-12-26;modificato;DS DS N°8;DS NÂ°8 FWD Long Range Pallas;prezzo: 64380 -> 64480;https://www.quattroruote.it/auto/ds/ds-n8/ds-n8-fwd-long-range-pallas-155169202503
+2026-12-26;modificato;DS DS N°8;DS NÂ°8 FWD Ãtoile;prezzo: 67640 -> 67740;https://www.quattroruote.it/auto/ds/ds-n8/ds-n8-fwd-etoile-155170202503
+2026-12-26;modificato;DS DS N°8;DS NÂ°8 FWD Long Range Ãtoile;prezzo: 71940 -> 72040;https://www.quattroruote.it/auto/ds/ds-n8/ds-n8-fwd-long-range-etoile-155171202503
+2026-12-26;modificato;DS DS N°8;DS NÂ°8 AWD Long Range Ãtoile;prezzo: 75740 -> 75840;https://www.quattroruote.it/auto/ds/ds-n8/ds-n8-awd-long-range-etoile-155172202503
+2026-12-26;modificato;FIAT 600e;600e Pop;prezzo: 31750 -> 32250;https://www.quattroruote.it/auto/fiat/600e/600e-pop-156265202511
+2026-12-26;modificato;FIAT 600e;600e Icon;prezzo: 33500 -> 34000;https://www.quattroruote.it/auto/fiat/600e/600e-icon-156266202511
+2026-12-26;modificato;FIAT 600e;600e Sport;prezzo: 36500 -> 37000;https://www.quattroruote.it/auto/fiat/600e/600e-sport-157844202604
+2026-12-26;modificato;FIAT 600e;600e La Prima;prezzo: 36500 -> 37000;https://www.quattroruote.it/auto/fiat/600e/600e-la-prima-149424202511
+2026-12-26;modificato;FIAT e-Ulysse;E-Ulysse 75 kWh L2 La Prima;prezzo: 66076 -> 67102;https://www.quattroruote.it/auto/fiat/e-ulysse/e-ulysse-75-kwh-l2-la-prima-157090202601
+2026-12-26;modificato;FIAT e-Ulysse;E-Ulysse 75 kWh L3 La Prima;prezzo: 67296 -> 68322;https://www.quattroruote.it/auto/fiat/e-ulysse/e-ulysse-75-kwh-l3-la-prima-157091202601
+2026-12-26;modificato;FIAT Grande Panda;Grande Panda 44 kWh Pop;prezzo: 23900 -> 24400;https://www.quattroruote.it/auto/fiat/grande-panda/grande-panda-44-kwh-pop-156435202508
+2026-12-26;modificato;FIAT Grande Panda;Grande Panda 44 kWh Icon;prezzo: 25650 -> 26150;https://www.quattroruote.it/auto/fiat/grande-panda/grande-panda-44-kwh-icon-156736202511
+2026-12-26;modificato;FIAT Grande Panda;Grande Panda 54 kWh Pop;prezzo: 25900 -> 26400;https://www.quattroruote.it/auto/fiat/grande-panda/grande-panda-54-kwh-pop-159943202610
+2026-12-26;modificato;FIAT Grande Panda;Grande Panda 54 kWh Icon;prezzo: 27650 -> 28150;https://www.quattroruote.it/auto/fiat/grande-panda/grande-panda-54-kwh-icon-159944202610
+2026-12-26;modificato;FIAT Grande Panda;Grande Panda 44 kWh La Prima;prezzo: 28650 -> 29150;https://www.quattroruote.it/auto/fiat/grande-panda/grande-panda-44-kwh-la-prima-154803202501
+2026-12-26;modificato;FIAT Grande Panda;Grande Panda 54 kWh La Prima;prezzo: 30650 -> 31150;https://www.quattroruote.it/auto/fiat/grande-panda/grande-panda-54-kwh-la-prima-159950202610
+2026-12-26;modificato;FIAT Qubo L;Qubo L e Pop;prezzo: 33850 -> 34350;https://www.quattroruote.it/auto/fiat/qubo-l/qubo-l-e-pop-157261202602
+2026-12-26;modificato;FIAT Qubo L;Qubo L e Icon;prezzo: 35600 -> 36100;https://www.quattroruote.it/auto/fiat/qubo-l/qubo-l-e-icon-157266202602
+2026-12-26;modificato;FIAT Qubo L;Qubo L e La Prima;prezzo: 38100 -> 38600;https://www.quattroruote.it/auto/fiat/qubo-l/qubo-l-e-la-prima-157271202602
+2026-12-26;modificato;FORD Capri;Capri Standard Range 190 CV Style;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/ford/capri/capri-standard-range-190-cv-style-157127202601
+2026-12-26;nuovo;FORD Capri;Capri Standard Range 190 CV Style;prezzo 45000;https://www.quattroruote.it/auto/ford/capri/capri-standard-range-190-cv-style-157127202611
+2026-12-26;nuovo;FORD Capri;Capri Standard Range 190 CV Premium;prezzo 47000;https://www.quattroruote.it/auto/ford/capri/capri-standard-range-190-cv-premium-157134202611
+2026-12-26;modificato;FORD Capri;Capri Standard Range 190 CV Premium;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/ford/capri/capri-standard-range-190-cv-premium-157134202601
+2026-12-26;modificato;FORD Capri;Capri Extended Range 286 CV Select;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/ford/capri/capri-extended-range-286-cv-select-155249202503
+2026-12-26;nuovo;FORD Capri;Capri Extended Range 286 CV Premium;prezzo 54000;https://www.quattroruote.it/auto/ford/capri/capri-extended-range-286-cv-premium-153391202611
+2026-12-26;modificato;FORD Capri;Capri Extended Range 286 CV Premium;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/ford/capri/capri-extended-range-286-cv-premium-153391202407
+2026-12-26;modificato;FORD Capri;Capri Extended Range 286 CV Collection;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/ford/capri/capri-extended-range-286-cv-collection-157725202603
+2026-12-26;modificato;FORD Capri;Capri Extended Range 340 CV AWD Select;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/ford/capri/capri-extended-range-340-cv-awd-select-155250202503
+2026-12-26;nuovo;FORD Capri;Capri Extended Range 340 CV AWD Premium;prezzo 57500;https://www.quattroruote.it/auto/ford/capri/capri-extended-range-340-cv-awd-premium-153393202611
+2026-12-26;modificato;FORD Capri;Capri Extended Range 340 CV AWD Premium;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/ford/capri/capri-extended-range-340-cv-awd-premium-153393202407
+2026-12-26;modificato;FORD Capri;Capri Extended Range 340 CV AWD Collect.;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/ford/capri/capri-extended-range-340-cv-awd-collect-157726202603
+2026-12-26;modificato;GENESIS GV60;GV60 84kWh AWD Premium;pomol: 110 -> 106;https://www.quattroruote.it/auto/genesis/gv60/gv60-84kwh-awd-premium-158012202604
+2026-12-26;modificato;GENESIS GV60;GV60 84kWh AWD Luxury;"pomol: 166 -> 163; ppeak: 490 -> 489";https://www.quattroruote.it/auto/genesis/gv60/gv60-84kwh-awd-luxury-158013202604
+2026-12-26;modificato;HYUNDAI Ioniq 3;Ioniq 3 61kWh N Line Launch Edition;"cons: 13.7 -> 15.7; autonomia: 445 -> 389";https://www.quattroruote.it/auto/hyundai/ioniq-3/ioniq-3-61kwh-n-line-launch-edition-159549202609
+2026-12-26;modificato;HYUNDAI Ioniq 5;Ioniq 5 84 kWh AWD XClass;"cons: None -> 17; autonomia: None -> 494";https://www.quattroruote.it/auto/hyundai/ioniq-5/ioniq-5-84-kwh-awd-xclass-158669202607
+2026-12-26;modificato;JEEP Compass;Compass Full-electric Altitude;prezzo: 47900 -> 48400;https://www.quattroruote.it/auto/jeep/compass/compass-full-electric-altitude-156553202611
+2026-12-26;modificato;JEEP Compass;Compass Full-electric Summit;prezzo: 50900 -> 51400;https://www.quattroruote.it/auto/jeep/compass/compass-full-electric-summit-157874202611
+2026-12-26;modificato;JEEP Compass;Compass Full-electric L.R. Altitude;prezzo: 51900 -> 52400;https://www.quattroruote.it/auto/jeep/compass/compass-full-electric-lr-altitude-158512202611
+2026-12-26;modificato;JEEP Compass;Compass Full-electric L.R. Summit;prezzo: 54900 -> 55400;https://www.quattroruote.it/auto/jeep/compass/compass-full-electric-lr-summit-158514202611
+2026-12-26;modificato;JEEP Avenger;Avenger BEV Longitude;prezzo: 39400 -> 39850;https://www.quattroruote.it/auto/jeep/avenger/avenger-bev-longitude-147847202605
+2026-12-26;modificato;JEEP Avenger;Avenger BEV Altitude;prezzo: 40400 -> 40850;https://www.quattroruote.it/auto/jeep/avenger/avenger-bev-altitude-147848202605
+2026-12-26;modificato;JEEP Avenger;Avenger BEV Summit;prezzo: 42400 -> 42600;https://www.quattroruote.it/auto/jeep/avenger/avenger-bev-summit-147849202605
+2026-12-26;modificato;JEEP Avenger;Avenger BEV 85th Anniversary;prezzo: 42400 -> 42600;https://www.quattroruote.it/auto/jeep/avenger/avenger-bev-85th-anniversary-158117202605
+2026-12-26;nuovo;LEAPMOTOR B03;B03 130kW (39,8 kWh) Look;prezzo 23400;https://www.quattroruote.it/auto/leapmotor/b03/b03-130kw-398-kwh-look-161819202612
+2026-12-26;nuovo;LEAPMOTOR B03;B03 145kW (53 kWh) Design;prezzo 27900;https://www.quattroruote.it/auto/leapmotor/b03/b03-145kw-53-kwh-design-161820202612
+2026-12-26;nuovo;LEAPMOTOR B03X;B03X 130kW (39,8 kWh) Look;prezzo 25400;https://www.quattroruote.it/auto/leapmotor/b03x/b03x-130kw-398-kwh-look-161849202612
+2026-12-26;modificato;LEAPMOTOR B03X;B03X 145kW (53 kWh) Life;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/leapmotor/b03x/b03x-145kw-53-kwh-life-158662202607
+2026-12-26;nuovo;LEAPMOTOR B03X;B03X 145kW (53 kWh) Look;prezzo 27900;https://www.quattroruote.it/auto/leapmotor/b03x/b03x-145kw-53-kwh-look-161850202612
+2026-12-26;modificato;LEAPMOTOR B03X;B03X 145kW (53 kWh) Design;prezzo: 29400 -> 29900;https://www.quattroruote.it/auto/leapmotor/b03x/b03x-145kw-53-kwh-design-158663202607
+2026-12-26;modificato;KIA PV5;PV5 71.2 kWh Long Range Pass. Air 7 pt.;m: 2290 -> 2225;https://www.quattroruote.it/auto/kia/pv5/pv5-712-kwh-long-range-pass-air-7-pt-158567202607
+2026-12-26;modificato;KIA PV5;PV5 71.2 kWh Long Range Pass. Earth 7pt;m: 2290 -> 2225;https://www.quattroruote.it/auto/kia/pv5/pv5-712-kwh-long-range-pass-earth-7pt-158568202607
+2026-12-26;nuovo;LEAPMOTOR B05;B05 160kW (56,2 kWh) Look;prezzo 28400;https://www.quattroruote.it/auto/leapmotor/b05/b05-160kw-562-kwh-look-161881202612
+2026-12-26;modificato;LEAPMOTOR B05;B05 160kW (67,1 kWh) Life;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/leapmotor/b05/b05-160kw-671-kwh-life-158007202604
+2026-12-26;nuovo;LEAPMOTOR B05;B05 160kW (67,1 kWh) Look;prezzo 30900;https://www.quattroruote.it/auto/leapmotor/b05/b05-160kw-671-kwh-look-161882202612
+2026-12-26;modificato;LEAPMOTOR B05;B05 160kW (67,1 kWh) Design;prezzo: 32400 -> 32900;https://www.quattroruote.it/auto/leapmotor/b05/b05-160kw-671-kwh-design-158008202604
+2026-12-26;nuovo;LEAPMOTOR B10;B10 160 kW (60.8 kWh) Look;prezzo 31400;https://www.quattroruote.it/auto/leapmotor/b10/b10-160-kw-608-kwh-look-161969202612
+2026-12-26;modificato;LEAPMOTOR B10;B10 160 kW (68.7 kWh) Life;"cons: 17.8 -> 17.6; autonomia: 386 -> 390; stato: disponibile -> esaurimento scorte";https://www.quattroruote.it/auto/leapmotor/b10/b10-160-kw-687-kwh-life-160165202610
+2026-12-26;nuovo;LEAPMOTOR B10;B10 160 kW (68.7 kWh) Look;prezzo 33900;https://www.quattroruote.it/auto/leapmotor/b10/b10-160-kw-687-kwh-look-161970202612
+2026-12-26;modificato;LEAPMOTOR B10;B10 160 kW (68.7 kWh) Design;"cons: 17.8 -> 17.6; prezzo: 35400 -> 35900; autonomia: 386 -> 390";https://www.quattroruote.it/auto/leapmotor/b10/b10-160-kw-687-kwh-design-160166202610
+2026-12-26;modificato;LEAPMOTOR T03;T03 70kW;prezzo: 19400 -> 19900;https://www.quattroruote.it/auto/leapmotor/t03/t03-70kw-153720202409
+2026-12-26;nuovo;LEPAS L6;L6 65kWh 217 CV Essence;prezzo 38700;https://www.quattroruote.it/auto/lepas/l6/l6-65kwh-217-cv-essence-162381202612
+2026-12-26;nuovo;LEPAS L6;L6 65kWh 217 CV Elegance;prezzo 41700;https://www.quattroruote.it/auto/lepas/l6/l6-65kwh-217-cv-elegance-162382202612
+2026-12-26;modificato;LEAPMOTOR C10;C10 220kW Design;prezzo: 42900 -> 43400;https://www.quattroruote.it/auto/leapmotor/c10/c10-220kw-design-159467202609
+2026-12-26;modificato;LEAPMOTOR C10;C10 420kW AWD Design;prezzo: 45400 -> 45900;https://www.quattroruote.it/auto/leapmotor/c10/c10-420kw-awd-design-159468202609
+2026-12-26;modificato;LEXUS RZ Full Electric;RZ Full Electric 350e Executive;"cons: 14.4 -> 14.7; autonomia: 496 -> 486";https://www.quattroruote.it/auto/lexus/rz-full-electric/rz-full-electric-350e-executive-157119202601
+2026-12-26;modificato;LEXUS RZ Full Electric;RZ Full Electric 500e 4WD Luxury;"cons: 18.1 -> 18.2; prezzo: 68800 -> 69900; autonomia: 394 -> 392";https://www.quattroruote.it/auto/lexus/rz-full-electric/rz-full-electric-500e-4wd-luxury-157120202601
+2026-12-26;nuovo;MERCEDES Classe C EQ;Classe C EQ 200 Advanced;prezzo 55539;https://www.quattroruote.it/auto/mercedes/classe-c-eq/classe-c-eq-200-advanced-162335202612
+2026-12-26;nuovo;MERCEDES Classe C EQ;Classe C EQ 200 Advanced Plus;prezzo 59199;https://www.quattroruote.it/auto/mercedes/classe-c-eq/classe-c-eq-200-advanced-plus-162336202612
+2026-12-26;nuovo;MERCEDES Classe C EQ;Classe C EQ 200 Premium;prezzo 63225;https://www.quattroruote.it/auto/mercedes/classe-c-eq/classe-c-eq-200-premium-162337202612
+2026-12-26;modificato;MERCEDES Classe C EQ;Classe C EQ 400 4Matic Advanced;l: 489 -> 494;https://www.quattroruote.it/auto/mercedes/classe-c-eq/classe-c-eq-400-4matic-advanced-158063202605
+2026-12-26;nuovo;MERCEDES Classe C EQ;Classe C EQ 200 Premium Plus;prezzo 72070;https://www.quattroruote.it/auto/mercedes/classe-c-eq/classe-c-eq-200-premium-plus-162338202612
+2026-12-26;modificato;MERCEDES Classe C EQ;Classe C EQ 400 4Matic Advance Plus;l: 489 -> 494;https://www.quattroruote.it/auto/mercedes/classe-c-eq/classe-c-eq-400-4matic-advance-plus-158064202605
+2026-12-26;modificato;MERCEDES Classe C EQ;Classe C EQ 400 4Matic Premium;l: 489 -> 494;https://www.quattroruote.it/auto/mercedes/classe-c-eq/classe-c-eq-400-4matic-premium-158065202605
+2026-12-26;modificato;MERCEDES Classe C EQ;Classe C EQ 400 4Matic Premium Plus;l: 489 -> 494;https://www.quattroruote.it/auto/mercedes/classe-c-eq/classe-c-eq-400-4matic-premium-plus-158066202605
+2026-12-26;modificato;MERCEDES CLA Shooting Brake 2025;CLA Shooting Brake 45 EQ 4M+ AMG Adv.;tipo: berlina 2/4 porte -> station wagon;https://www.quattroruote.it/auto/mercedes/cla-shooting-brake-2025/cla-shooting-brake-45-eq-4m-plus-amg-adv-159558202608
+2026-12-26;modificato;MERCEDES CLA Shooting Brake 2025;CLA Shooting Brake 45 EQ 4M+ AMG Adv.Pl.;tipo: berlina 2/4 porte -> station wagon;https://www.quattroruote.it/auto/mercedes/cla-shooting-brake-2025/cla-shooting-brake-45-eq-4m-plus-amg-advpl-159559202608
+2026-12-26;modificato;MERCEDES CLA Shooting Brake 2025;CLA Shooting Brake 45 EQ 4M+ AMG Prem.;tipo: berlina 2/4 porte -> station wagon;https://www.quattroruote.it/auto/mercedes/cla-shooting-brake-2025/cla-shooting-brake-45-eq-4m-plus-amg-prem-159560202608
+2026-12-26;modificato;MERCEDES CLA Shooting Brake 2025;CLA Shooting Brake 45 EQ 4M+ AMG Prem.Pl;tipo: berlina 2/4 porte -> station wagon;https://www.quattroruote.it/auto/mercedes/cla-shooting-brake-2025/cla-shooting-brake-45-eq-4m-plus-amg-prempl-159561202608
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 250+ Progressive;prezzo: 58260 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-250-plus-progressive-150086202310
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 250+ Progressive Advanced;prezzo: 60450 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-250-plus-progressive-advanced-150087202310
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 250+ AMG Line Advanced;prezzo: 64464 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-250-plus-amg-line-advanced-150088202310
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 250+ Progressive Advanced Plus;prezzo: 62097 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-250-plus-progressive-advanced-plus-150089202310
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 250+ Electric Art Advanced Plus;prezzo: 63012 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-250-plus-electric-art-advanced-plus-150090202310
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 250+ AMG Line Advanced Plus;prezzo: 66111 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-250-plus-amg-line-advanced-plus-150091202310
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 250+ AMG Line Premium;prezzo: 69021 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-250-plus-amg-line-premium-150092202310
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 300 4Matic Progressive;prezzo: 59860 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-300-4matic-progressive-150093202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 300 4Matic Progressive Advanced;prezzo: 62050 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-300-4matic-progressive-advanced-150094202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 300 4Matic AMG Line Advanced;prezzo: 66064 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-300-4matic-amg-line-advanced-150095202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 300 4Matic Progressive Advanced Plus;prezzo: 63697 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-300-4matic-progressive-advanced-plus-150096202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 300 4Matic Electric Art Advanc. Plus;prezzo: 64612 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-300-4matic-electric-art-advanc-plus-150097202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 300 4Matic AMG Line Advanced Plus;prezzo: 67711 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-300-4matic-amg-line-advanced-plus-150098202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 300 4Matic AMG Line Premium;prezzo: 70621 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-300-4matic-amg-line-premium-150099202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 350 4Matic Progressive;prezzo: 62600 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-350-4matic-progressive-150100202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 350 4Matic Progressive Advanced;prezzo: 64790 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-350-4matic-progressive-advanced-150101202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 350 4Matic AMG Line Advanced;prezzo: 68804 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-350-4matic-amg-line-advanced-150102202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 350 4Matic Progressive Advanced Plus;prezzo: 66437 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-350-4matic-progressive-advanced-plus-150103202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 350 4Matic Electric Art Advanc. Plus;prezzo: 67352 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-350-4matic-electric-art-advanc-plus-150104202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 350 4Matic AMG Line Advanced Plus;prezzo: 70451 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-350-4matic-amg-line-advanced-plus-150105202501
+2026-12-26;modificato;MERCEDES EQB (X243);EQB 350 4Matic AMG Line Premium;prezzo: 73361 -> None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-350-4matic-amg-line-premium-150106202501
+2026-12-26;nuovo;MERCEDES EQB (X243);EQB 250+ Business Extra;prezzo None;https://www.quattroruote.it/auto/mercedes/eqb-----x243/eqb-250-plus-business-extra-154769202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 250+ Progressive;prezzo: 56660 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-250-plus-progressive-150111202310
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 250+ Progressive Advanced;prezzo: 58850 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-250-plus-progressive-advanced-150112202310
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 250+ AMG Line Advanced;prezzo: 62864 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-250-plus-amg-line-advanced-150113202310
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 250+ Progressive Advanced Plus;prezzo: 60497 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-250-plus-progressive-advanced-plus-150114202310
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 250+ Electric Art Advanced Plus;prezzo: 61412 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-250-plus-electric-art-advanced-plus-150115202310
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 250+ AMG Line Advanced Plus;prezzo: 64511 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-250-plus-amg-line-advanced-plus-150116202310
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 250+ AMG Line Premium;prezzo: 67421 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-250-plus-amg-line-premium-150117202310
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 300 4Matic Progressive;prezzo: 58240 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-300-4matic-progressive-150118202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 300 4Matic Progressive Advanced;prezzo: 60430 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-300-4matic-progressive-advanced-150119202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 300 4Matic AMG Line Advanced;prezzo: 64444 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-300-4matic-amg-line-advanced-150120202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 300 4Matic Progressive Advanced Plus;prezzo: 62077 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-300-4matic-progressive-advanced-plus-150121202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 300 4Matic Electric Art Advanced Pl.;prezzo: 62992 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-300-4matic-electric-art-advanced-pl-150122202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 300 4Matic AMG Line Advanced Plus;prezzo: 66091 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-300-4matic-amg-line-advanced-plus-150123202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 300 4Matic AMG Line Premium;prezzo: 69001 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-300-4matic-amg-line-premium-150124202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 350 4Matic Progressive;prezzo: 60980 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-350-4matic-progressive-150125202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 350 4Matic Progressive Advanced;prezzo: 63170 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-350-4matic-progressive-advanced-150126202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 350 4Matic AMG Line Advanced;prezzo: 67184 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-350-4matic-amg-line-advanced-150127202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 350 4Matic Progressive Advanced Plus;prezzo: 64817 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-350-4matic-progressive-advanced-plus-150128202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 350 4Matic Electric Art Advanced Pl.;prezzo: 65732 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-350-4matic-electric-art-advanced-pl-150129202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 350 4Matic AMG Line Advanced Plus;prezzo: 68831 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-350-4matic-amg-line-advanced-plus-150130202501
+2026-12-26;modificato;MERCEDES EQA (H243);EQA 350 4Matic AMG Line Premium;prezzo: 71741 -> None;https://www.quattroruote.it/auto/mercedes/eqa-----h243/eqa-350-4matic-amg-line-premium-150131202501
+2026-12-26;nuovo;MERCEDES EQV;EQV 300 Long;prezzo None;https://www.quattroruote.it/auto/mercedes/eqv/eqv-300-long-136434202009
+2026-12-26;modificato;MERCEDES EQV;EQV 300 Long;prezzo: 99970 -> None;https://www.quattroruote.it/auto/mercedes/eqv/eqv-300-long-136434202403
+2026-12-26;nuovo;MERCEDES EQV;EQV 300 Extralong;prezzo None;https://www.quattroruote.it/auto/mercedes/eqv/eqv-300-extralong-138795202010
+2026-12-26;modificato;MERCEDES EQV;EQV 300 Extralong;prezzo: 101110 -> None;https://www.quattroruote.it/auto/mercedes/eqv/eqv-300-extralong-138795202504
+2026-12-26;nuovo;MERCEDES EQV;EQV 250 Long;prezzo None;https://www.quattroruote.it/auto/mercedes/eqv/eqv-250-long-144106202203
+2026-12-26;modificato;MERCEDES EQV;EQV 250 Long;prezzo: 95800 -> None;https://www.quattroruote.it/auto/mercedes/eqv/eqv-250-long-144106202403
+2026-12-26;nuovo;MERCEDES EQV;EQV 250 Extralong;prezzo None;https://www.quattroruote.it/auto/mercedes/eqv/eqv-250-extralong-144107202203
+2026-12-26;modificato;MERCEDES EQV;EQV 250 Extralong;prezzo: 96940 -> None;https://www.quattroruote.it/auto/mercedes/eqv/eqv-250-extralong-144107202403
+2026-12-26;modificato;MERCEDES GLC Elettrica;GLC EQ 300 4Matic Advanced;pomol: 245 -> 360;https://www.quattroruote.it/auto/mercedes/glc-elettrica/glc-eq-300-4matic-advanced-158300202606
+2026-12-26;modificato;MERCEDES GLC Elettrica;GLC EQ 300 4Matic Advanced Plus;pomol: 245 -> 360;https://www.quattroruote.it/auto/mercedes/glc-elettrica/glc-eq-300-4matic-advanced-plus-158301202606
+2026-12-26;modificato;MERCEDES GLC Elettrica;GLC EQ 300 4Matic Premium;pomol: 245 -> 360;https://www.quattroruote.it/auto/mercedes/glc-elettrica/glc-eq-300-4matic-premium-158302202606
+2026-12-26;modificato;MERCEDES GLC Elettrica;GLC EQ 300 4Matic Premium Plus;pomol: 245 -> 360;https://www.quattroruote.it/auto/mercedes/glc-elettrica/glc-eq-300-4matic-premium-plus-158303202606
+2026-12-26;modificato;NISSAN Leaf;Leaf 52 kWh Engage;"pomol: 100 -> 95; cons: None -> 14.1; autonomia: None -> 369";https://www.quattroruote.it/auto/nissan/leaf/leaf-52-kwh-engage-157106202601
+2026-12-26;modificato;NISSAN Leaf;Leaf 75 kWh Engage;"pomol: 122 -> 95; cons: None -> 13.8; autonomia: None -> 543";https://www.quattroruote.it/auto/nissan/leaf/leaf-75-kwh-engage-157108202601
+2026-12-26;modificato;NISSAN Leaf;Leaf 52 kWh Advance;"pomol: 100 -> 95; cons: None -> 14.1; autonomia: None -> 369";https://www.quattroruote.it/auto/nissan/leaf/leaf-52-kwh-advance-157107202601
+2026-12-26;modificato;NISSAN Leaf;Leaf 75 kWh Advance;"pomol: 122 -> 95; cons: None -> 13.8; autonomia: None -> 543";https://www.quattroruote.it/auto/nissan/leaf/leaf-75-kwh-advance-157109202601
+2026-12-26;modificato;NISSAN Leaf;Leaf 75 kWh Evolve;"pomol: 122 -> 95; cons: None -> 13.8; autonomia: None -> 543";https://www.quattroruote.it/auto/nissan/leaf/leaf-75-kwh-evolve-157110202601
+2026-12-26;nuovo;NISSAN Ariya;Ariya 63 kWh Advance;prezzo None;https://www.quattroruote.it/auto/nissan/ariya/ariya-63-kwh-advance-144893202204
+2026-12-26;modificato;NISSAN Ariya;Ariya 63 kWh Advance;prezzo: 48850 -> None;https://www.quattroruote.it/auto/nissan/ariya/ariya-63-kwh-advance-144893202304
+2026-12-26;modificato;NISSAN Ariya;Ariya 87 kWh Evolve;prezzo: 59850 -> None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-evolve-144894202204
+2026-12-26;modificato;NISSAN Ariya;Ariya 87 kWh 4WD Evolve;prezzo: 63850 -> None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-4wd-evolve-144895202204
+2026-12-26;nuovo;NISSAN Ariya;Ariya 87 kWh Advance;prezzo None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-advance-145776202207
+2026-12-26;modificato;NISSAN Ariya;Ariya 87 kWh Advance;prezzo: 55350 -> None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-advance-145776202304
+2026-12-26;nuovo;NISSAN Ariya;Ariya 87 kWh 4WD Advance;prezzo None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-4wd-advance-145777202207
+2026-12-26;nuovo;NISSAN Ariya;Ariya 87 kWh 4WD Advance;prezzo None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-4wd-advance-145777202304
+2026-12-26;nuovo;NISSAN Ariya;Ariya 63 kWh Evolve;prezzo None;https://www.quattroruote.it/auto/nissan/ariya/ariya-63-kwh-evolve-145778202207
+2026-12-26;modificato;NISSAN Ariya;Ariya 63 kWh Engage;prezzo: 42500 -> None;https://www.quattroruote.it/auto/nissan/ariya/ariya-63-kwh-engage-148535202304
+2026-12-26;nuovo;NISSAN Ariya;Ariya 87 kWh Engage;prezzo None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-engage-148536202304
+2026-12-26;nuovo;NISSAN Ariya;Ariya 87 kWh 4WD Evolve +;prezzo None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-4wd-evolve--plus-148540202304
+2026-12-26;modificato;NISSAN Ariya;Ariya 87 kWh 4WD Nismo;prezzo: 65850 -> None;https://www.quattroruote.it/auto/nissan/ariya/ariya-87-kwh-4wd-nismo-154864202410
+2026-12-26;modificato;OPEL Astra-e;Astra-e 156 CV Start;prezzo: 39900 -> 40800;https://www.quattroruote.it/auto/opel/astra-e/astra-e-156-cv-start-159966202610
+2026-12-26;modificato;OPEL Astra-e;Astra-e 156 CV Edition;prezzo: 40450 -> 41350;https://www.quattroruote.it/auto/opel/astra-e/astra-e-156-cv-edition-151073202602
+2026-12-26;modificato;OPEL Astra-e;Astra-e 156 CV GS;prezzo: 42550 -> 43450;https://www.quattroruote.it/auto/opel/astra-e/astra-e-156-cv-gs-151074202602
+2026-12-26;modificato;OPEL Astra-e;Astra-e 156 CV Ultimate;prezzo: 45300 -> 46200;https://www.quattroruote.it/auto/opel/astra-e/astra-e-156-cv-ultimate-157430202602
+2026-12-26;modificato;OPEL Astra-e Sport Tourer;Astra-e 156 CV Sports Tourer Start;prezzo: 41100 -> 42000;https://www.quattroruote.it/auto/opel/astra-e-sport-tourer/astra-e-156-cv-sports-tourer-start-159970202610
+2026-12-26;modificato;OPEL Astra-e Sport Tourer;Astra-e 156 CV Sports Tourer Edition;prezzo: 41650 -> 42550;https://www.quattroruote.it/auto/opel/astra-e-sport-tourer/astra-e-156-cv-sports-tourer-edition-151075202602
+2026-12-26;modificato;OPEL Astra-e Sport Tourer;Astra-e 156 CV Sports Tourer GS;prezzo: 43750 -> 44650;https://www.quattroruote.it/auto/opel/astra-e-sport-tourer/astra-e-156-cv-sports-tourer-gs-151076202602
+2026-12-26;modificato;OPEL Astra-e Sport Tourer;Astra-e 156 CV Sports Tourer Ultimate;prezzo: 46500 -> 47400;https://www.quattroruote.it/auto/opel/astra-e-sport-tourer/astra-e-156-cv-sports-tourer-ultimate-157431202602
+2026-12-26;modificato;MINI All electric Mini Countryman;Mini Countryman E Blackyard;prezzo: 40006 -> 39006;https://www.quattroruote.it/auto/mini/all-electric-mini-countryman/mini-countryman-e-blackyard-155353202601
+2026-12-26;modificato;OPEL Combo-e Life;Combo Electric 50kWh L1 Edition+;prezzo: 36900 -> 37550;https://www.quattroruote.it/auto/opel/combo-e-life/combo-electric-50kwh-l1-edition-plus-153258202407
+2026-12-26;modificato;OPEL Combo-e Life;Combo Electric 50kWh L2 Edition+;prezzo: 37900 -> 38550;https://www.quattroruote.it/auto/opel/combo-e-life/combo-electric-50kwh-l2-edition-plus-153260202407
+2026-12-26;modificato;OPEL Combo-e Life;Combo Electric 50kWh L1 Elegance+;prezzo: 39400 -> 40050;https://www.quattroruote.it/auto/opel/combo-e-life/combo-electric-50kwh-l1-elegance-plus-153259202407
+2026-12-26;modificato;OPEL Combo-e Life;Combo Electric 50kWh L2 Elegance+;prezzo: 40400 -> 41050;https://www.quattroruote.it/auto/opel/combo-e-life/combo-electric-50kwh-l2-elegance-plus-153261202407
+2026-12-26;modificato;OPEL Frontera-e;Frontera-e 113 CV Start;prezzo: 30500 -> 31300;https://www.quattroruote.it/auto/opel/frontera-e/frontera-e-113-cv-start-159976202610
+2026-12-26;modificato;OPEL Frontera-e;Frontera-e 113 CV Edition;prezzo: 31500 -> 32300;https://www.quattroruote.it/auto/opel/frontera-e/frontera-e-113-cv-edition-153157202406
+2026-12-26;modificato;OPEL Frontera-e;Frontera-e 113 CV Extended Range Edition;prezzo: 33500 -> 34300;https://www.quattroruote.it/auto/opel/frontera-e/frontera-e-113-cv-extended-range-edition-156285202507
+2026-12-26;modificato;OPEL Frontera-e;Frontera-e 113 CV GS;prezzo: 33600 -> 34400;https://www.quattroruote.it/auto/opel/frontera-e/frontera-e-113-cv-gs-153158202406
+2026-12-26;modificato;OPEL Frontera-e;Frontera-e 113 CV Extended Range GS;prezzo: 35600 -> 36400;https://www.quattroruote.it/auto/opel/frontera-e/frontera-e-113-cv-extended-range-gs-156286202507
+2026-12-26;modificato;OPEL Grandland;Grandland Full Electric 213CV 73kWh St.;prezzo: 40400 -> 41300;https://www.quattroruote.it/auto/opel/grandland/grandland-full-electric-213cv-73kwh-st-160900202611
+2026-12-26;modificato;OPEL Grandland;Grandland Full Electric 213CV 73kWh Ed.;prezzo: 41300 -> 42200;https://www.quattroruote.it/auto/opel/grandland/grandland-full-electric-213cv-73kwh-ed-154005202507
+2026-12-26;modificato;OPEL Grandland;Grandland Full Electric 213 CV 73kWh GS;prezzo: 44350 -> 45250;https://www.quattroruote.it/auto/opel/grandland/grandland-full-electric-213-cv-73kwh-gs-154007202507
+2026-12-26;modificato;OPEL Grandland;Grandland Full Electric 213CV 73kWh Ult.;prezzo: 47300 -> 48200;https://www.quattroruote.it/auto/opel/grandland/grandland-full-electric-213cv-73kwh-ult-156587202510
+2026-12-26;modificato;OPEL Grandland;Grandland Full Electric 230 CV 97kWh GS;prezzo: 47850 -> 48750;https://www.quattroruote.it/auto/opel/grandland/grandland-full-electric-230-cv-97kwh-gs-156583202510
+2026-12-26;modificato;OPEL Grandland;Grandland Full Electric 325 CV 73kWh GS;prezzo: 50350 -> 51250;https://www.quattroruote.it/auto/opel/grandland/grandland-full-electric-325-cv-73kwh-gs-156584202510
+2026-12-26;modificato;OPEL Grandland;Grandland Full Electric 230CV 97kWh Ult.;prezzo: 50800 -> 51700;https://www.quattroruote.it/auto/opel/grandland/grandland-full-electric-230cv-97kwh-ult-156588202510
+2026-12-26;modificato;OPEL Grandland;Grandland Full Electric 325CV 73kWh Ult.;prezzo: 53300 -> 54200;https://www.quattroruote.it/auto/opel/grandland/grandland-full-electric-325cv-73kwh-ult-156289202507
+2026-12-26;modificato;OPEL Corsa-e;Corsa-e 136 CV 5p. Start;prezzo: 33900 -> 34700;https://www.quattroruote.it/auto/opel/corsa-e/corsa-e-136-cv-5p-start-160819202611
+2026-12-26;modificato;OPEL Corsa-e;Corsa-e 136 CV 5p. Edition;prezzo: 34400 -> 35200;https://www.quattroruote.it/auto/opel/corsa-e/corsa-e-136-cv-5p-edition-153824202610
+2026-12-26;modificato;OPEL Corsa-e;Corsa-e 136 CV 5p. GS;prezzo: 35750 -> 36550;https://www.quattroruote.it/auto/opel/corsa-e/corsa-e-136-cv-5p-gs-149415202610
+2026-12-26;modificato;OPEL Corsa-e;Corsa-e 156 CV 5p. GS;prezzo: 36750 -> 37550;https://www.quattroruote.it/auto/opel/corsa-e/corsa-e-156-cv-5p-gs-149416202610
+2026-12-26;modificato;OPEL Corsa-e;Corsa-e 136 CV 5p. Ultimate;prezzo: 37650 -> 38550;https://www.quattroruote.it/auto/opel/corsa-e/corsa-e-136-cv-5p-ultimate-156589202610
+2026-12-26;modificato;OPEL Corsa-e;Corsa-e 156 CV 5p. Ultimate;prezzo: 38650 -> 39550;https://www.quattroruote.it/auto/opel/corsa-e/corsa-e-156-cv-5p-ultimate-156590202610
+2026-12-26;modificato;OPEL Corsa-e;Corsa-e 281 CV 5p. GSe;prezzo: 39990 -> 40790;https://www.quattroruote.it/auto/opel/corsa-e/corsa-e-281-cv-5p-gse-159952202610
+2026-12-26;modificato;OPEL Mokka-e;Mokka-e 156 CV Start;prezzo: 36600 -> 37400;https://www.quattroruote.it/auto/opel/mokka-e/mokka-e-156-cv-start-160897202611
+2026-12-26;modificato;OPEL Mokka-e;Mokka-e 156 CV Edition;prezzo: 37200 -> 38000;https://www.quattroruote.it/auto/opel/mokka-e/mokka-e-156-cv-edition-151177202511
+2026-12-26;modificato;OPEL Mokka-e;Mokka-e 156 CV GS;prezzo: 39000 -> 39800;https://www.quattroruote.it/auto/opel/mokka-e/mokka-e-156-cv-gs-151178202511
+2026-12-26;modificato;OPEL Mokka-e;Mokka-e 156 CV Ultimate;prezzo: 40650 -> 41450;https://www.quattroruote.it/auto/opel/mokka-e/mokka-e-156-cv-ultimate-151179202511
+2026-12-26;modificato;OPEL Mokka-e;Mokka-e 281 CV GSe;prezzo: 47750 -> 48550;https://www.quattroruote.it/auto/opel/mokka-e/mokka-e-281-cv-gse-156580202510
+2026-12-26;modificato;OPEL Zafira e-Life;Zafira El. 50kWh Business Edition M;prezzo: 51000 -> 52050;https://www.quattroruote.it/auto/opel/zafira-e-life/zafira-el-50kwh-business-edition-m-157049202512
+2026-12-26;modificato;OPEL Zafira e-Life;Zafira El. 50kWh Business Edition L;prezzo: 52000 -> 53050;https://www.quattroruote.it/auto/opel/zafira-e-life/zafira-el-50kwh-business-edition-l-157048202512
+2026-12-26;modificato;OPEL Zafira e-Life;Zafira El. 75kWh Business Edition M;prezzo: 57000 -> 58050;https://www.quattroruote.it/auto/opel/zafira-e-life/zafira-el-75kwh-business-edition-m-157053202512
+2026-12-26;modificato;OPEL Zafira e-Life;Zafira El. 75kWh Business Edition L;prezzo: 58000 -> 59050;https://www.quattroruote.it/auto/opel/zafira-e-life/zafira-el-75kwh-business-edition-l-157052202512
+2026-12-26;modificato;OPEL Zafira e-Life;Zafira El. 50kWh Business Elegance M;prezzo: 58400 -> 59450;https://www.quattroruote.it/auto/opel/zafira-e-life/zafira-el-50kwh-business-elegance-m-157051202512
+2026-12-26;modificato;OPEL Zafira e-Life;Zafira El. 50kWh Business Elegance L;prezzo: 59400 -> 60450;https://www.quattroruote.it/auto/opel/zafira-e-life/zafira-el-50kwh-business-elegance-l-157050202512
+2026-12-26;modificato;OPEL Zafira e-Life;Zafira El. 75kWh Business Elegance M;prezzo: 64400 -> 65450;https://www.quattroruote.it/auto/opel/zafira-e-life/zafira-el-75kwh-business-elegance-m-157055202512
+2026-12-26;modificato;OPEL Zafira e-Life;Zafira El. 75kWh Business Elegance L;prezzo: 65400 -> 66450;https://www.quattroruote.it/auto/opel/zafira-e-life/zafira-el-75kwh-business-elegance-l-157054202512
+2026-12-26;modificato;PEUGEOT 2008-e-2008;2008 motore elettrico 156 CV Style;prezzo: 39500 -> 39600;https://www.quattroruote.it/auto/peugeot/2008-e-2008/2008-motore-elettrico-156-cv-style-153629202611
+2026-12-26;modificato;PEUGEOT 2008-e-2008;2008 motore elettrico 156 CV Allure Plus;prezzo: 41350 -> 41450;https://www.quattroruote.it/auto/peugeot/2008-e-2008/2008-motore-elettrico-156-cv-allure-plus-160969202611
+2026-12-26;modificato;PEUGEOT 2008-e-2008;2008 motore elettrico 156 CV Lumiere;prezzo: 41700 -> 41800;https://www.quattroruote.it/auto/peugeot/2008-e-2008/2008-motore-elettrico-156-cv-lumiere-160050202610
+2026-12-26;modificato;PEUGEOT 2008-e-2008;2008 motore elettrico 156 CV GT Plus;prezzo: 42450 -> 42550;https://www.quattroruote.it/auto/peugeot/2008-e-2008/2008-motore-elettrico-156-cv-gt-plus-160970202611
+2026-12-26;modificato;PEUGEOT 408;408 mot.el. (58,2kWh) 210 CV Allure Plus;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/peugeot/408/408-motel-582kwh-210-cv-allure-plus-160037202610
+2026-12-26;modificato;PEUGEOT 408;408 mot.el. (58,2kWh) 210 CV Allure Bus.;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/peugeot/408/408-motel-582kwh-210-cv-allure-bus-160040202610
+2026-12-26;modificato;PEUGEOT 408;408 mot.el. (58,2kWh) 210 CV GT Plus;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/peugeot/408/408-motel-582kwh-210-cv-gt-plus-160041202610
+2026-12-26;modificato;PEUGEOT 408;408 mot.el. (58,2kWh) 210CV GT Exclusive;stato: disponibile -> esaurimento scorte;https://www.quattroruote.it/auto/peugeot/408/408-motel-582kwh-210cv-gt-exclusive-157585202603
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 mot.el. (74kWh) 210 CV Allure Plus;prezzo: 49030 -> 49130;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-motel-74kwh-210-cv-allure-plus-160318202610
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 mot.el. (74kWh) 210 CV Allure Bus.;prezzo: 49880 -> 49980;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-motel-74kwh-210-cv-allure-bus-157295202602
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 Dual Motor (74kWh) 325 CV All.Bus.;prezzo: 51880 -> 51980;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-dual-motor-74kwh-325-cv-allbus-157297202602
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 mot.el. (74kWh) 210 CV GT Plus;prezzo: 53030 -> 53130;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-motel-74kwh-210-cv-gt-plus-160319202610
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 mot. el. (98kWh) 230 L.R. Allure Pl;prezzo: 53280 -> 53380;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-mot-el-98kwh-230-lr-allure-pl-160320202610
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 mot.el.(98kWh) 230 L.R. Allure Bus.;prezzo: 54130 -> 54230;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-motel98kwh-230-lr-allure-bus-157296202602
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 Dual Motor (74kWh) 325 CV GT Plus;prezzo: 55030 -> 55130;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-dual-motor-74kwh-325-cv-gt-plus-160315202610
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 mot.el. (74kWh) 210 CV GT Exclusive;prezzo: 55980 -> 56080;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-motel-74kwh-210-cv-gt-exclusive-156647202510
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 mot. el. (98kWh) 230CV L.R. GT Plus;prezzo: 57080 -> 57180;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-mot-el-98kwh-230cv-lr-gt-plus-160321202610
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 Dual Motor (74kWh) 325 CV GT Excl.;prezzo: 57980 -> 58080;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-dual-motor-74kwh-325-cv-gt-excl-156644202510
+2026-12-26;modificato;PEUGEOT 5008-e-5008;5008 mot. el. (98kWh) 230CV L.R. GT Excl;prezzo: 60030 -> 60130;https://www.quattroruote.it/auto/peugeot/5008-e-5008/5008-mot-el-98kwh-230cv-lr-gt-excl-156648202510
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 mot. el. (74kWh) 210 Allure Plus;prezzo: 44530 -> 44630;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-mot-el-74kwh-210-allure-plus-160191202610
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 mot. elet. (74kWh) 210CV All.Bus.;prezzo: 45430 -> 45530;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-mot-elet-74kwh-210cv-allbus-157289202602
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 Dual Motor (74kWh) 325CV All.Bus.;prezzo: 47830 -> 47930;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-dual-motor-74kwh-325cv-allbus-157288202602
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 mot. el. (74kWh) 210 GT Plus;prezzo: 49030 -> 49130;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-mot-el-74kwh-210-gt-plus-160192202610
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 mot. el. (96.9kWh) Long R. All.Pl;prezzo: 49180 -> 49280;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-mot-el-969kwh-long-r-allpl-160198202610
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 mot.elet.(96.9kWh) L.R.230CV A.B.;prezzo: 50080 -> 50180;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-motelet969kwh-lr230cv-ab-157290202602
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 Dual Motor (74kWh) 325 CV GT Plus;prezzo: 51030 -> 51130;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-dual-motor-74kwh-325-cv-gt-plus-160190202610
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 mot. elet. (74kWh) 210CV GT Exc.;prezzo: 51980 -> 52080;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-mot-elet-74kwh-210cv-gt-exc-156601202510
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 mot. el. (96.9kWh) Long R. GT Pl.;prezzo: 53080 -> 53180;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-mot-el-969kwh-long-r-gt-pl-160193202610
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 Dual Motor (74kWh) 325CV GT Excl.;prezzo: 53980 -> 54080;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-dual-motor-74kwh-325cv-gt-excl-156603202510
+2026-12-26;modificato;PEUGEOT e-3008;e-3008 mot.el.(96.9kWh)L.R.230CV GT Exc.;prezzo: 56230 -> 56330;https://www.quattroruote.it/auto/peugeot/e-3008/e-3008-motel969kwhlr230cv-gt-exc-156602202510
+2026-12-26;modificato;PEUGEOT e-308;e-308 mot.elettr.(58,3kWh) 156 All. Plus;prezzo: 40900 -> 41000;https://www.quattroruote.it/auto/peugeot/e-3082/e-308-motelettr583kwh-156-all-plus-160085202610
+2026-12-26;modificato;PEUGEOT e-308;e-308 mot.elettr. (58,3kWh) 156 GT Plus;prezzo: 43550 -> 43650;https://www.quattroruote.it/auto/peugeot/e-3082/e-308-motelettr-583kwh-156-gt-plus-160086202610
+2026-12-26;modificato;PEUGEOT e-308;e-308 mot.elett.(58,3kWh) 156 SW All.Pl.;prezzo: 41900 -> 42000;https://www.quattroruote.it/auto/peugeot/e-308S/e-308-motelett583kwh-156-sw-allpl-160087202610
+2026-12-26;modificato;PEUGEOT e-308;e-308 mot.elett.(58,3kWh) 156 SW GT Plus;prezzo: 44550 -> 44650;https://www.quattroruote.it/auto/peugeot/e-308S/e-308-motelett583kwh-156-sw-gt-plus-160088202610
+2026-12-26;modificato;PEUGEOT 208-e-208;208 motore elettrico 136 CV 5p. Sty.Plus;prezzo: 35580 -> 35680;https://www.quattroruote.it/auto/peugeot/208-e-208/208-motore-elettrico-136-cv-5p-styplus-160890202611
+2026-12-26;modificato;PEUGEOT 208-e-208;208 motore elettrico 136 CV 5p. All.Plus;prezzo: 37080 -> 37180;https://www.quattroruote.it/auto/peugeot/208-e-208/208-motore-elettrico-136-cv-5p-allplus-160889202611
+2026-12-26;modificato;PEUGEOT 208-e-208;208 motore elettrico 136CV 5p. Lumiere;prezzo: 37430 -> 37530;https://www.quattroruote.it/auto/peugeot/208-e-208/208-motore-elettrico-136cv-5p-lumiere-160022202610
+2026-12-26;modificato;PEUGEOT 208-e-208;208 motore elettrico 156 CV 5p. All.Plus;prezzo: 38080 -> 38180;https://www.quattroruote.it/auto/peugeot/208-e-208/208-motore-elettrico-156-cv-5p-allplus-160891202611
+2026-12-26;modificato;PEUGEOT 208-e-208;208 motore elettrico 156CV 5p. Lumiere;prezzo: 38430 -> 38530;https://www.quattroruote.it/auto/peugeot/208-e-208/208-motore-elettrico-156cv-5p-lumiere-160023202610
+2026-12-26;modificato;PEUGEOT 208-e-208;208 motore elettrico 156 CV 5p. GT Plus;prezzo: 40130 -> 40230;https://www.quattroruote.it/auto/peugeot/208-e-208/208-motore-elettrico-156-cv-5p-gt-plus-160892202611
+2026-12-26;modificato;PEUGEOT 208-e-208;208 motore elettrico 281 CV 5p. GTi;prezzo: 44900 -> 45000;https://www.quattroruote.it/auto/peugeot/208-e-208/208-motore-elettrico-281-cv-5p-gti-158418202606
+2026-12-26;modificato;PEUGEOT e-Rifter;e-Rifter mot.el. 136 CV 50kWh Allure Std;prezzo: 38030 -> 38680;https://www.quattroruote.it/auto/peugeot/e-rifter/e-rifter-motel-136-cv-50kwh-allure-std-141687202405
+2026-12-26;modificato;PEUGEOT e-Rifter;e-Rifter mot.el. 136CV 50kWh Allure Long;prezzo: 39030 -> 39680;https://www.quattroruote.it/auto/peugeot/e-rifter/e-rifter-motel-136cv-50kwh-allure-long-145449202412
+2026-12-26;modificato;PEUGEOT e-Rifter;e-Rifter mot.el. 136 CV 50kWh GT Std;prezzo: 40530 -> 41180;https://www.quattroruote.it/auto/peugeot/e-rifter/e-rifter-motel-136-cv-50kwh-gt-std-141689202509
+2026-12-26;modificato;PEUGEOT e-Rifter;e-Rifter mot.el. 136 CV 50kWh GT Long;prezzo: 41530 -> 42180;https://www.quattroruote.it/auto/peugeot/e-rifter/e-rifter-motel-136-cv-50kwh-gt-long-145450202509
+2026-12-26;modificato;PEUGEOT e-Traveller;e-Traveller elet. 136CV 75kWh Std Bs;prezzo: 57600 -> 58650;https://www.quattroruote.it/auto/peugeot/e-traveller/e-traveller-elet-136cv-75kwh-std-bs-139537202407
+2026-12-26;modificato;PEUGEOT e-Traveller;e-Traveller elet. 136CV 75kWh Long Bs;prezzo: 58600 -> 59650;https://www.quattroruote.it/auto/peugeot/e-traveller/e-traveller-elet-136cv-75kwh-long-bs-139533202407
+2026-12-26;modificato;PEUGEOT e-Traveller;e-Traveller elet. 136CV 75kWh Std Bs Vip;prezzo: 65000 -> 66050;https://www.quattroruote.it/auto/peugeot/e-traveller/e-traveller-elet-136cv-75kwh-std-bs-vip-139538202407
+2026-12-26;modificato;PEUGEOT e-Traveller;e-Traveller elet. 136CV 75kWh Long BsVip;prezzo: 66000 -> 67050;https://www.quattroruote.it/auto/peugeot/e-traveller/e-traveller-elet-136cv-75kwh-long-bsvip-139534202407
+2026-12-26;modificato;PORSCHE Cayenne;Cayenne S Electric;pomol: 544 -> 228;https://www.quattroruote.it/auto/porsche/cayenne/cayenne-s-electric-157647202603
+2026-12-26;modificato;PORSCHE Cayenne;Cayenne Turbo Electric;ppeak: 857 -> 993;https://www.quattroruote.it/auto/porsche/cayenne/cayenne-turbo-electric-156855202511
+2026-12-26;modificato;PORSCHE Cayenne Coupé;Cayenne S CoupÃ© Electric;pomol: 544 -> 228;https://www.quattroruote.it/auto/porsche/cayenne-coupe/cayenne-s-coupe-electric-158033202604
+2026-12-26;modificato;PORSCHE Cayenne Coupé;Cayenne Turbo CoupÃ© Electric;"pomol: 435 -> 228; ppeak: 857 -> 993";https://www.quattroruote.it/auto/porsche/cayenne-coupe/cayenne-turbo-coupe-electric-158034202604
+2026-12-26;modificato;SKODA Enyaq;Enyaq 60 Selection;prezzo: 43500 -> 43600;https://www.quattroruote.it/auto/skoda/enyaq/enyaq-60-selection-157923202604
+2026-12-26;modificato;SKODA Enyaq;Enyaq 85 Selection;prezzo: 47850 -> 47950;https://www.quattroruote.it/auto/skoda/enyaq/enyaq-85-selection-157924202604
+2026-12-26;modificato;SKODA Enyaq;Enyaq 85x 4x4 Selection;prezzo: 50750 -> 50850;https://www.quattroruote.it/auto/skoda/enyaq/enyaq-85x-4x4-selection-157925202604
+2026-12-26;modificato;SKODA Enyaq;Enyaq 85 SportLine;prezzo: 51200 -> 51300;https://www.quattroruote.it/auto/skoda/enyaq/enyaq-85-sportline-150941202604
+2026-12-26;modificato;SKODA Enyaq;Enyaq 85x 4x4 Sportline;prezzo: 54100 -> 54200;https://www.quattroruote.it/auto/skoda/enyaq/enyaq-85x-4x4-sportline-150944202604
+2026-12-26;modificato;SKODA Elroq;Elroq 60;prezzo: 38300 -> 38350;https://www.quattroruote.it/auto/skoda/elroq/elroq-60-154616202604
+2026-12-26;modificato;SKODA Elroq;Elroq 60 Selection;prezzo: 40300 -> 40350;https://www.quattroruote.it/auto/skoda/elroq/elroq-60-selection-157967202604
+2026-12-26;modificato;SKODA Elroq;Elroq 60 Sportline;prezzo: 42300 -> 42350;https://www.quattroruote.it/auto/skoda/elroq/elroq-60-sportline-154617202604
+2026-12-26;modificato;SKODA Elroq;Elroq 85 Selection;prezzo: 44550 -> 44600;https://www.quattroruote.it/auto/skoda/elroq/elroq-85-selection-157968202604
+2026-12-26;modificato;SKODA Elroq;Elroq 85 Sportline;prezzo: 46600 -> 46650;https://www.quattroruote.it/auto/skoda/elroq/elroq-85-sportline-154618202604
+2026-12-26;modificato;SKODA Elroq;Elroq 85X 4x4 Selection;prezzo: 46800 -> 46850;https://www.quattroruote.it/auto/skoda/elroq/elroq-85x-4x4-selection-157969202604
+2026-12-26;modificato;SKODA Elroq;Elroq 85X 4x4 Sportline;prezzo: 48850 -> 48900;https://www.quattroruote.it/auto/skoda/elroq/elroq-85x-4x4-sportline-156451202604
+2026-12-26;modificato;SKODA Elroq;Elroq 4x4 RS;prezzo: 52050 -> 52100;https://www.quattroruote.it/auto/skoda/elroq/elroq-4x4-rs-156172202604
+2026-12-26;modificato;SKODA Peaq;Peaq 90 4x4 Selection;"m: 2529 -> 2407; pomol: 105 -> 122";https://www.quattroruote.it/auto/skoda/peaq/peaq-90-4x4-selection-158673202607
+2026-12-26;modificato;SKODA Peaq;Peaq 90 4x4 Sportline;"m: 2529 -> 2407; pomol: 105 -> 122";https://www.quattroruote.it/auto/skoda/peaq/peaq-90-4x4-sportline-158675202607
+2026-12-26;modificato;SKODA Enyaq Coupé;Enyaq CoupÃ© 60 Selection;prezzo: 46100 -> 46200;https://www.quattroruote.it/auto/skoda/enyaq-coupe/enyaq-coupe-60-selection-157964202604
+2026-12-26;modificato;SKODA Enyaq Coupé;Enyaq CoupÃ© 85 Selection;prezzo: 50600 -> 50700;https://www.quattroruote.it/auto/skoda/enyaq-coupe/enyaq-coupe-85-selection-157965202604
+2026-12-26;modificato;SKODA Enyaq Coupé;Enyaq CoupÃ© 85x 4x4 Selection;prezzo: 53500 -> 53600;https://www.quattroruote.it/auto/skoda/enyaq-coupe/enyaq-coupe-85x-4x4-selection-157966202604
+2026-12-26;modificato;SKODA Enyaq Coupé;Enyaq CoupÃ© 85 Sportline;prezzo: 53950 -> 54050;https://www.quattroruote.it/auto/skoda/enyaq-coupe/enyaq-coupe-85-sportline-150908202604
+2026-12-26;modificato;SKODA Enyaq Coupé;Enyaq CoupÃ© 85x 4x4 RS;prezzo: 57950 -> 58050;https://www.quattroruote.it/auto/skoda/enyaq-coupe/enyaq-coupe-85x-4x4-rs-155973202604
+2026-12-26;modificato;SUBARU Solterra;Solterra 71,4 kWh 4E-xperience;pomol: 160 -> 185;https://www.quattroruote.it/auto/subaru/solterra/solterra-714-kwh-4e-xperience-145451202407
+2026-12-26;modificato;SUBARU Solterra;Solterra 71,4 kWh 4E-xperience+;pomol: 160 -> 185;https://www.quattroruote.it/auto/subaru/solterra/solterra-714-kwh-4e-xperience-plus-145452202407
+2026-12-26;modificato;VOLKSWAGEN ID.Buzz;ID.Buzz Pro Passo Corto;prezzo: 61840 -> 62100;https://www.quattroruote.it/auto/volkswagen/idbuzz/idbuzz-pro-passo-corto-153907202409
+2026-12-26;modificato;VOLKSWAGEN ID.Buzz;ID.Buzz Pro Passo Lungo;"cap: 82 -> 91; prezzo: 63700 -> 63960; autonomia: 406 -> 450";https://www.quattroruote.it/auto/volkswagen/idbuzz/idbuzz-pro-passo-lungo-153908202409
+2026-12-26;nuovo;VOLKSWAGEN ID.Buzz;ID.Buzz Pro 4MOTION Passo Corto;prezzo 65510;https://www.quattroruote.it/auto/volkswagen/idbuzz/idbuzz-pro-4motion-passo-corto-162320202612
+2026-12-26;nuovo;VOLKSWAGEN ID.Buzz;ID.Buzz Pro 4MOTION Passo Lungo;prezzo 67370;https://www.quattroruote.it/auto/volkswagen/idbuzz/idbuzz-pro-4motion-passo-lungo-162321202612
+2026-12-26;modificato;VOLKSWAGEN ID.Buzz;ID.Buzz GTX 4MOTION Passo Corto;prezzo: 77010 -> 77270;https://www.quattroruote.it/auto/volkswagen/idbuzz/idbuzz-gtx-4motion-passo-corto-153909202409
+2026-12-26;modificato;VOLKSWAGEN ID.Buzz;ID.Buzz GTX 4MOTION Passo Lungo;"cap: 82 -> 91; prezzo: 78870 -> 79130; autonomia: 398 -> 442";https://www.quattroruote.it/auto/volkswagen/idbuzz/idbuzz-gtx-4motion-passo-lungo-153910202409
+2026-12-26;modificato;VOLKSWAGEN ID.Cross;ID.Cross 37 kWh Trend;m: 1623 -> 1620;https://www.quattroruote.it/auto/volkswagen/idcross/idcross-37-kwh-trend-160866202610
+2026-12-26;modificato;VOLKSWAGEN ID.Cross;ID.Cross 37 kWh Life;"m: 1623 -> 1630; pomol: 71 -> 61; cons: 13.8 -> 14.5; autonomia: 268 -> 255";https://www.quattroruote.it/auto/volkswagen/idcross/idcross-37-kwh-life-160864202610
+2026-12-26;modificato;VOLKSWAGEN ID.Cross;ID.Cross 37 kWh Style;"m: 1623 -> 1637; pomol: 71 -> 61; cons: 13.8 -> 14.6; autonomia: 268 -> 253";https://www.quattroruote.it/auto/volkswagen/idcross/idcross-37-kwh-style-160865202610
+2026-12-26;nuovo;VOLKSWAGEN ID.Cross;ID.Cross 37 kWh R-Line;prezzo 36800;https://www.quattroruote.it/auto/volkswagen/idcross/idcross-37-kwh-r-line-162161202611
+2026-12-26;modificato;VOLKSWAGEN ID.Cross;ID.Cross 52 kWh Life;"m: 1623 -> 1639; pomol: 109 -> 61; cons: 14.4 -> 15.1; autonomia: 382 -> 364";https://www.quattroruote.it/auto/volkswagen/idcross/idcross-52-kwh-life-158813202607
+2026-12-26;modificato;VOLKSWAGEN ID.Cross;ID.Cross 52 kWh Style;"m: 1623 -> 1646; pomol: 109 -> 61; cons: 14.4 -> 15.2; autonomia: 382 -> 362";https://www.quattroruote.it/auto/volkswagen/idcross/idcross-52-kwh-style-158814202607
+2026-12-26;modificato;VOLVO EX30;EX30 Single Motor RWD Core;"prezzo: 37700 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-motor-rwd-core-149196202306
+2026-12-26;modificato;VOLVO EX30;EX30 Single Motor RWD Plus;"prezzo: 40300 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-motor-rwd-plus-149197202306
+2026-12-26;modificato;VOLVO EX30;EX30 Single Motor Extend. Range RWD Core;"prezzo: 40900 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-motor-extend-range-rwd-core-149198202306
+2026-12-26;modificato;VOLVO EX30;EX30 Single Motor Extend. Range RWD Plus;"prezzo: 42600 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-motor-extend-range-rwd-plus-149199202306
+2026-12-26;modificato;VOLVO EX30;EX30 Single Motor Ext. Range RWD Ultra;"prezzo: 49650 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-motor-ext-range-rwd-ultra-149200202306
+2026-12-26;modificato;VOLVO EX30;EX30 Single Motor RWD Essential;"prezzo: 36350 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-motor-rwd-essential-155356202503
+2026-12-26;modificato;VOLVO EX30;EX30 Single Motor RWD Plus Black Edition;"prezzo: 41800 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-motor-rwd-plus-black-edition-156563202509
+2026-12-26;modificato;VOLVO EX30;EX30 Single M.Ext. Range RWD Plus B.E.;"prezzo: 44100 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-mext-range-rwd-plus-be-156564202509
+2026-12-26;modificato;VOLVO EX30;EX30 Single Mot.Ext.Range RWD Ultra B.E.;"prezzo: 50350 -> None; stato: esaurimento scorte -> disponibile";https://www.quattroruote.it/auto/volvo/ex30-2023-/ex30-single-motextrange-rwd-ultra-be-156565202509
+2026-12-26;modificato;ZEEKR X;X full electric 340 CV RWD Long Range;pomol: 150 -> 106;https://www.quattroruote.it/auto/zeekr/x/x-full-electric-340-cv-rwd-long-range-157866202603
+2026-12-26;modificato;ZEEKR X;X full electric 496 CV AWD Privilege;pomol: 218 -> 156;https://www.quattroruote.it/auto/zeekr/x/x-full-electric-496-cv-awd-privilege-157868202603
+2026-12-26;modificato;ZEEKR 7GT;7GT full electric 421 CV RWD Core;pomol: 163 -> 140;https://www.quattroruote.it/auto/zeekr/7gt/7gt-full-electric-421-cv-rwd-core-157857202603
+2026-12-26;modificato;ZEEKR 7GT;7GT full electric 421 CV RWD Long Range;pomol: 163 -> 140;https://www.quattroruote.it/auto/zeekr/7gt/7gt-full-electric-421-cv-rwd-long-range-157858202603
+2026-12-26;modificato;ZEEKR 7GT;7GT full electric 646 CV AWD Privilege;prezzo: 61100 -> 62500;https://www.quattroruote.it/auto/zeekr/7gt/7gt-full-electric-646-cv-awd-privilege-157859202603
+2026-12-26;non più in listino;BMW i3 (I01);i3 120 Ah;;https://www.quattroruote.it/auto/bmw/i3------i01/i3-120-ah-127147201809
+2026-12-26;non più in listino;BMW i3 (I01);i3 120 Ah Advantage;;https://www.quattroruote.it/auto/bmw/i3------i01/i3-120-ah-advantage-127148201809
+2026-12-26;non più in listino;BMW i3 (I01);i3s 120 Ah;;https://www.quattroruote.it/auto/bmw/i3------i01/i3s-120-ah-127149201809
+2026-12-26;non più in listino;BMW i3 (I01);i3s 120 Ah Advantage;;https://www.quattroruote.it/auto/bmw/i3------i01/i3s-120-ah-advantage-127150201809
+2026-12-26;non più in listino;BMW i3 (I01);i3 120 Ah Unique Forever;;https://www.quattroruote.it/auto/bmw/i3------i01/i3-120-ah-unique-forever-142889202109
+2026-12-26;non più in listino;BMW i3 (I01);i3 120 Ah Advantage Unique Forever;;https://www.quattroruote.it/auto/bmw/i3------i01/i3-120-ah-advantage-unique-forever-142890202109
+2026-12-26;non più in listino;BMW i3 (I01);i3s 120 Ah Unique Forever;;https://www.quattroruote.it/auto/bmw/i3------i01/i3s-120-ah-unique-forever-142891202109
+2026-12-26;non più in listino;BMW i3 (I01);i3s 120 Ah Advantage Unique Forever;;https://www.quattroruote.it/auto/bmw/i3------i01/i3s-120-ah-advantage-unique-forever-142892202109
+2026-12-26;non più in listino;CUPRA Born;Born 59kWh 204 CV Impulse+;;https://www.quattroruote.it/auto/cupra/born/born-59kwh-204-cv-impulse-plus-156247202507
+2026-12-26;non più in listino;CUPRA Born;Born 59kWh 231 CV Impulse+;;https://www.quattroruote.it/auto/cupra/born/born-59kwh-231-cv-impulse-plus-153191202507
+2026-12-26;non più in listino;CUPRA Born;Born 79kWh 231 CV Impulse+;;https://www.quattroruote.it/auto/cupra/born/born-79kwh-231-cv-impulse-plus-156246202507
+2026-12-26;non più in listino;CUPRA Born;Born 79kWh 326 CV VZ;;https://www.quattroruote.it/auto/cupra/born/born-79kwh-326-cv-vz-153190202507
+2026-12-26;non più in listino;LEAPMOTOR B03X;B03X 130kW (39,8 kWh) Life;;https://www.quattroruote.it/auto/leapmotor/b03x/b03x-130kw-398-kwh-life-158661202607
+2026-12-26;non più in listino;LEAPMOTOR B05;B05 160kW (56,2 kWh) Life;;https://www.quattroruote.it/auto/leapmotor/b05/b05-160kw-562-kwh-life-158006202604
+2026-12-26;non più in listino;LEAPMOTOR B10;B10 160 kW (56,2 kWh) Life;;https://www.quattroruote.it/auto/leapmotor/b10/b10-160-kw-562-kwh-life-156267202507
+2026-12-26;non più in listino;LEAPMOTOR B10;B10 160 kW (60.8 kWh) Life;;https://www.quattroruote.it/auto/leapmotor/b10/b10-160-kw-608-kwh-life-160164202610
+2026-12-26;non più in listino;LEAPMOTOR B10;B10 160 kW (67,1 kWh) Life;;https://www.quattroruote.it/auto/leapmotor/b10/b10-160-kw-671-kwh-life-156268202507
+2026-12-26;non più in listino;LEAPMOTOR B10;B10 160 kW (67,1 kWh) Design;;https://www.quattroruote.it/auto/leapmotor/b10/b10-160-kw-671-kwh-design-156269202507
+2026-12-26;non più in listino;TOYOTA bZ4X Touring;bZ4X EV 204 CV Pure;;https://www.quattroruote.it/auto/toyota/bz4x-touring/bz4x-ev-204-cv-pure-149406202311
+2026-12-26;non più in listino;TOYOTA bZ4X Touring;bZ4X EV 204 CV Lounge;;https://www.quattroruote.it/auto/toyota/bz4x-touring/bz4x-ev-204-cv-lounge-149152202311
+2026-12-26;non più in listino;TOYOTA bZ4X Touring;bZ4X EV 218 CV Lounge AWD-i;;https://www.quattroruote.it/auto/toyota/bz4x-touring/bz4x-ev-218-cv-lounge-awd-i-150501202311
