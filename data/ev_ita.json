@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26",
+ "aggiornato": "2027-01-01",
  "righe": [
   {
    "modello": "ABARTH 500e",
@@ -685,28 +685,6 @@
   },
   {
    "modello": "AUDI A2 e-tron",
-   "allestimento": "A2 e-tron 240 kW S line",
-   "tipo": "berlina 3/5 porte",
-   "posti": 5,
-   "cap": 84,
-   "h": 157,
-   "w": 179,
-   "l": 432,
-   "m": 2005,
-   "pomol": 121,
-   "ppeak": 326,
-   "cons": 14.2,
-   "vmax": 200,
-   "prezzo": 54400,
-   "anno": 2026,
-   "autonomia": 592,
-   "autonomia_fonte": "calcolata",
-   "stato": "disponibile",
-   "url": "https://www.quattroruote.it/auto/audi/a2-e-tron/a2-e-tron-240-kw-s-line-159644202609",
-   "aggiornato_il": "2026-11-22"
-  },
-  {
-   "modello": "AUDI A2 e-tron",
    "allestimento": "A2 e-tron 240 kW S line Limited Edition",
    "tipo": "berlina 3/5 porte",
    "posti": 5,
@@ -725,6 +703,28 @@
    "autonomia_fonte": "calcolata",
    "stato": "disponibile",
    "url": "https://www.quattroruote.it/auto/audi/a2-e-tron/a2-e-tron-240-kw-s-line-limited-edition-159648202609",
+   "aggiornato_il": "2026-11-22"
+  },
+  {
+   "modello": "AUDI A2 e-tron",
+   "allestimento": "A2 e-tron 240 kW S line",
+   "tipo": "berlina 3/5 porte",
+   "posti": 5,
+   "cap": 84,
+   "h": 157,
+   "w": 179,
+   "l": 432,
+   "m": 2005,
+   "pomol": 121,
+   "ppeak": 326,
+   "cons": 14.2,
+   "vmax": 200,
+   "prezzo": 54400,
+   "anno": 2026,
+   "autonomia": 592,
+   "autonomia_fonte": "calcolata",
+   "stato": "disponibile",
+   "url": "https://www.quattroruote.it/auto/audi/a2-e-tron/a2-e-tron-240-kw-s-line-159644202609",
    "aggiornato_il": "2026-11-22"
   },
   {
@@ -2599,28 +2599,6 @@
   },
   {
    "modello": "AUDI Q6 e-tron",
-   "allestimento": "Q6 e-tron quattro S line",
-   "tipo": "Suv/Fuoristrada",
-   "posti": 5,
-   "cap": 100,
-   "h": 169,
-   "w": 194,
-   "l": 477,
-   "m": 2400,
-   "pomol": 163,
-   "ppeak": 428,
-   "cons": 16.3,
-   "vmax": 210,
-   "prezzo": 79400,
-   "anno": 2026,
-   "autonomia": 613,
-   "autonomia_fonte": "calcolata",
-   "stato": "disponibile",
-   "url": "https://www.quattroruote.it/auto/audi/q6-e-tronL/q6-e-tron-quattro-s-line-158141202605",
-   "aggiornato_il": "2026-11-22"
-  },
-  {
-   "modello": "AUDI Q6 e-tron",
    "allestimento": "Q6 e-tron quattro S line edition",
    "tipo": "Suv/Fuoristrada",
    "posti": 5,
@@ -2639,6 +2617,28 @@
    "autonomia_fonte": "calcolata",
    "stato": "esaurimento scorte",
    "url": "https://www.quattroruote.it/auto/audi/q6-e-tronL/q6-e-tron-quattro-s-line-edition-152175202601",
+   "aggiornato_il": "2026-11-22"
+  },
+  {
+   "modello": "AUDI Q6 e-tron",
+   "allestimento": "Q6 e-tron quattro S line",
+   "tipo": "Suv/Fuoristrada",
+   "posti": 5,
+   "cap": 100,
+   "h": 169,
+   "w": 194,
+   "l": 477,
+   "m": 2400,
+   "pomol": 163,
+   "ppeak": 428,
+   "cons": 16.3,
+   "vmax": 210,
+   "prezzo": 79400,
+   "anno": 2026,
+   "autonomia": 613,
+   "autonomia_fonte": "calcolata",
+   "stato": "disponibile",
+   "url": "https://www.quattroruote.it/auto/audi/q6-e-tronL/q6-e-tron-quattro-s-line-158141202605",
    "aggiornato_il": "2026-11-22"
   },
   {
@@ -8463,13 +8463,13 @@
    "ppeak": 135,
    "cons": 13.8,
    "vmax": 160,
-   "prezzo": 33550,
+   "prezzo": 33850,
    "anno": 2026,
    "autonomia": 279,
    "autonomia_fonte": "calcolata",
    "stato": "disponibile",
    "url": "https://www.quattroruote.it/auto/cupra/raval/raval-37-kwh-135-cv-custom-by-abt-160125202610",
-   "aggiornato_il": "2026-11-22"
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "CUPRA Raval",
@@ -8529,13 +8529,13 @@
    "ppeak": 211,
    "cons": 13.6,
    "vmax": 160,
-   "prezzo": 37950,
+   "prezzo": 38700,
    "anno": 2026,
    "autonomia": 404,
    "autonomia_fonte": "calcolata",
    "stato": "disponibile",
    "url": "https://www.quattroruote.it/auto/cupra/raval/raval-52-kwh-211-cv-edge-plus-158328202606",
-   "aggiornato_il": "2026-11-22"
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "CUPRA Raval",
@@ -8561,6 +8561,28 @@
   },
   {
    "modello": "CUPRA Raval",
+   "allestimento": "Raval 52 kWh 211 CV Custom by ABT Plus",
+   "tipo": null,
+   "posti": 5,
+   "cap": 55,
+   "h": 151,
+   "w": 178,
+   "l": 405,
+   "m": 1610,
+   "pomol": 61,
+   "ppeak": 211,
+   "cons": 13.6,
+   "vmax": 160,
+   "prezzo": 40200,
+   "anno": 2026,
+   "autonomia": 404,
+   "autonomia_fonte": "calcolata",
+   "stato": "disponibile",
+   "url": "https://www.quattroruote.it/auto/cupra/raval/raval-52-kwh-211-cv-custom-by-abt-plus-162410202612",
+   "aggiornato_il": "2027-01-01"
+  },
+  {
+   "modello": "CUPRA Raval",
    "allestimento": "Raval 52 kWh 226 CV VZ Century",
    "tipo": null,
    "posti": 5,
@@ -8572,14 +8594,14 @@
    "pomol": 61,
    "ppeak": 226,
    "cons": 13.8,
-   "vmax": 175,
-   "prezzo": 43950,
+   "vmax": 190,
+   "prezzo": 44850,
    "anno": 2026,
    "autonomia": 399,
    "autonomia_fonte": "calcolata",
    "stato": "disponibile",
    "url": "https://www.quattroruote.it/auto/cupra/raval/raval-52-kwh-226-cv-vz-century-159177202608",
-   "aggiornato_il": "2026-11-22"
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "CUPRA Raval",
@@ -8594,14 +8616,14 @@
    "pomol": 61,
    "ppeak": 226,
    "cons": 13.8,
-   "vmax": 175,
+   "vmax": 190,
    "prezzo": 46600,
    "anno": 2026,
    "autonomia": 399,
    "autonomia_fonte": "calcolata",
    "stato": "disponibile",
    "url": "https://www.quattroruote.it/auto/cupra/raval/raval-52-kwh-226-cv-vz-manganese-159178202608",
-   "aggiornato_il": "2026-11-22"
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "CUPRA Raval",
@@ -8624,6 +8646,28 @@
    "stato": "esaurimento scorte",
    "url": "https://www.quattroruote.it/auto/cupra/raval/raval-52-kwh-226-cv-launch-edition-vz-157896202604",
    "aggiornato_il": "2026-11-22"
+  },
+  {
+   "modello": "CUPRA Raval",
+   "allestimento": "Raval 52 kWh 226 CV Custom by ABT VZ",
+   "tipo": null,
+   "posti": 5,
+   "cap": 55,
+   "h": 151,
+   "w": 178,
+   "l": 405,
+   "m": 1639,
+   "pomol": 61,
+   "ppeak": 226,
+   "cons": 13.8,
+   "vmax": 190,
+   "prezzo": 48300,
+   "anno": 2026,
+   "autonomia": 399,
+   "autonomia_fonte": "calcolata",
+   "stato": "disponibile",
+   "url": "https://www.quattroruote.it/auto/cupra/raval/raval-52-kwh-226-cv-custom-by-abt-vz-162411202612",
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "CUPRA Tavascan",
@@ -16024,7 +16068,7 @@
    "posti": 5,
    "cap": 54,
    "h": 153,
-   "w": 172,
+   "w": 180,
    "l": 408,
    "m": 1595,
    "pomol": 84,
@@ -16037,7 +16081,7 @@
    "autonomia_fonte": "calcolata",
    "stato": "esaurimento scorte",
    "url": "https://www.quattroruote.it/auto/jeep/avenger/avenger-bev-longitude-147847202410",
-   "aggiornato_il": "2026-11-22"
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "JEEP Avenger",
@@ -16068,7 +16112,7 @@
    "posti": 5,
    "cap": 54,
    "h": 153,
-   "w": 172,
+   "w": 180,
    "l": 408,
    "m": 1595,
    "pomol": 84,
@@ -16081,7 +16125,7 @@
    "autonomia_fonte": "calcolata",
    "stato": "esaurimento scorte",
    "url": "https://www.quattroruote.it/auto/jeep/avenger/avenger-bev-altitude-147848202410",
-   "aggiornato_il": "2026-11-22"
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "JEEP Avenger",
@@ -16112,7 +16156,7 @@
    "posti": 5,
    "cap": 54,
    "h": 153,
-   "w": 172,
+   "w": 180,
    "l": 408,
    "m": 1595,
    "pomol": 84,
@@ -16125,7 +16169,7 @@
    "autonomia_fonte": "calcolata",
    "stato": "esaurimento scorte",
    "url": "https://www.quattroruote.it/auto/jeep/avenger/avenger-bev-black-edition-157778202603",
-   "aggiornato_il": "2026-11-22"
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "JEEP Avenger",
@@ -16134,7 +16178,7 @@
    "posti": 5,
    "cap": 54,
    "h": 153,
-   "w": 172,
+   "w": 180,
    "l": 408,
    "m": 1595,
    "pomol": 84,
@@ -16147,7 +16191,7 @@
    "autonomia_fonte": "calcolata",
    "stato": "esaurimento scorte",
    "url": "https://www.quattroruote.it/auto/jeep/avenger/avenger-bev-summit-147849202410",
-   "aggiornato_il": "2026-11-22"
+   "aggiornato_il": "2027-01-01"
   },
   {
    "modello": "JEEP Avenger",
@@ -51021,28 +51065,6 @@
   },
   {
    "modello": "ZEEKR 7X",
-   "allestimento": "7X full electric 421 CV RWD Core",
-   "tipo": "station wagon",
-   "posti": 5,
-   "cap": 75,
-   "h": 165,
-   "w": 193,
-   "l": 479,
-   "m": 2470,
-   "pomol": 163,
-   "ppeak": 421,
-   "cons": 17.8,
-   "vmax": 210,
-   "prezzo": 54100,
-   "anno": 2026,
-   "autonomia": 421,
-   "autonomia_fonte": "calcolata",
-   "stato": "esaurimento scorte",
-   "url": "https://www.quattroruote.it/auto/zeekr/7x/7x-full-electric-421-cv-rwd-core-157875202603",
-   "aggiornato_il": "2026-11-22"
-  },
-  {
-   "modello": "ZEEKR 7X",
    "allestimento": "7X full electric 455 CV RWD Core",
    "tipo": "station wagon",
    "posti": 5,
@@ -51061,6 +51083,28 @@
    "autonomia_fonte": "calcolata",
    "stato": "disponibile",
    "url": "https://www.quattroruote.it/auto/zeekr/7x/7x-full-electric-455-cv-rwd-core-160563202610",
+   "aggiornato_il": "2026-11-22"
+  },
+  {
+   "modello": "ZEEKR 7X",
+   "allestimento": "7X full electric 421 CV RWD Core",
+   "tipo": "station wagon",
+   "posti": 5,
+   "cap": 75,
+   "h": 165,
+   "w": 193,
+   "l": 479,
+   "m": 2470,
+   "pomol": 163,
+   "ppeak": 421,
+   "cons": 17.8,
+   "vmax": 210,
+   "prezzo": 54100,
+   "anno": 2026,
+   "autonomia": 421,
+   "autonomia_fonte": "calcolata",
+   "stato": "esaurimento scorte",
+   "url": "https://www.quattroruote.it/auto/zeekr/7x/7x-full-electric-421-cv-rwd-core-157875202603",
    "aggiornato_il": "2026-11-22"
   },
   {
